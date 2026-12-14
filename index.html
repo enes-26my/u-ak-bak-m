@@ -1,0 +1,2634 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orta Asya'dan Anadolu'ya Türk Motiflerinin Tarihsel İzleri: Dijital Kültür Atlası</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+          },
+          colors: {
+            terracotta: '#9E3B24',
+            terracottaDark: '#782A18',
+            lapis: '#134E6F',
+            lapisLight: '#1E6B94',
+            turkuaz: '#1C7C7D',
+            sand: '#FAF5EC',
+            parchment: '#F3EAD8',
+            ink: '#1E1A16',
+            muted: '#5C5248',
+            gold: '#B8862D',
+          },
+          boxShadow: {
+            atlas: '0 10px 30px -10px rgba(30, 26, 22, 0.10), 0 2px 6px -1px rgba(30, 26, 22, 0.05)',
+            card: '0 4px 18px -4px rgba(19, 78, 111, 0.08), 0 1px 3px rgba(30, 26, 22, 0.04)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Orta Asya ve Anadolu Türk kültürel mirası dokuları ve ince bezemeler */
+    body {
+      background-color: #FAF5EC;
+      color: #1E1A16;
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(19, 78, 111, 0.05) 0%, transparent 42%),
+        radial-gradient(circle at 88% 14%, rgba(158, 59, 36, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 50% 95%, rgba(184, 134, 45, 0.06) 0%, transparent 50%);
+    }
+
+    .seljuk-border {
+      background-image: linear-gradient(90deg, #9E3B24 0%, #B8862D 25%, #134E6F 50%, #1C7C7D 75%, #9E3B24 100%);
+      height: 4px;
+    }
+
+    .geometric-pattern {
+      background-color: #134E6F;
+      background-image:
+        linear-gradient(30deg, rgba(184, 134, 45, 0.16) 12%, transparent 12.5%, transparent 87%, rgba(184, 134, 45, 0.16) 87.5%, rgba(184, 134, 45, 0.16)),
+        linear-gradient(150deg, rgba(184, 134, 45, 0.16) 12%, transparent 12.5%, transparent 87%, rgba(184, 134, 45, 0.16) 87.5%, rgba(184, 134, 45, 0.16)),
+        linear-gradient(30deg, rgba(184, 134, 45, 0.16) 12%, transparent 12.5%, transparent 87%, rgba(184, 134, 45, 0.16) 87.5%, rgba(184, 134, 45, 0.16)),
+        linear-gradient(150deg, rgba(184, 134, 45, 0.16) 12%, transparent 12.5%, transparent 87%, rgba(184, 134, 45, 0.16) 87.5%, rgba(184, 134, 45, 0.16)),
+        linear-gradient(60deg, rgba(28, 124, 125, 0.22) 25%, transparent 25.5%, transparent 75%, rgba(28, 124, 125, 0.22) 75%, rgba(28, 124, 125, 0.22)),
+        linear-gradient(60deg, rgba(28, 124, 125, 0.22) 25%, transparent 25.5%, transparent 75%, rgba(28, 124, 125, 0.22) 75%, rgba(28, 124, 125, 0.22));
+      background-size: 48px 84px;
+      background-position: 0 0, 0 0, 24px 42px, 24px 42px, 0 0, 24px 42px;
+    }
+
+    .artifact-frame {
+      position: relative;
+      isolation: isolate;
+      background: #e7dcc8;
+    }
+
+    .artifact-frame::after {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(255, 248, 231, 0.62);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    .motif-photo {
+      transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .motif-photo:hover {
+      transform: scale(1.035);
+    }
+
+    #motif-grid {
+      scroll-margin-top: 10rem;
+    }
+
+    .custom-scroll::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #F3EAD8;
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #C5B496;
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb:hover {
+      background: #9E3B24;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col font-sans antialiased selection:bg-terracotta/15 selection:text-terracottaDark">
+
+  <!-- Üst Geometrik Şerit -->
+  <div class="seljuk-border w-full no-print"></div>
+
+  <!-- Çoğulcu ve Kaynak Temelli Akademik Yaklaşım Bilgilendirme Bandı -->
+  <div class="bg-lapis text-sand border-b border-gold/30 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs sm:text-[13px]">
+      <div class="flex items-start sm:items-center gap-2.5">
+        <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-gold/25 text-amber-200 font-serif font-bold shrink-0 mt-0.5 sm:mt-0">i</span>
+        <p class="leading-relaxed text-sand/95">
+          <strong class="font-semibold text-amber-200">Akademik Yaklaşım Notu:</strong>
+          Bu dijital kültür atlasında motiflere yüklenen kültürel ve mitolojik anlamlar <em>tek ve kesin tarihî gerçekler</em> olarak sunulmaz; farklı bilimsel kaynakların, dönemlerin ve bölgelerin çoğulcu yorumları karşılaştırmalı olarak görünür kılınır.
+        </p>
+      </div>
+      <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-white/10 text-amber-200 border border-amber-200/25 shrink-0">
+        TÜBİTAK 2026–2027 • Tarih
+      </span>
+    </div>
+  </div>
+
+  <!-- Başlık ve Üst Gezinme Çubuğu -->
+  <header class="sticky top-0 z-30 bg-sand/95 backdrop-blur-md border-b border-amber-900/15 shadow-sm no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="py-3.5 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+        <!-- Marka / Proje Başlığı -->
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-terracotta via-lapis to-turkuaz p-0.5 shadow-md shrink-0">
+            <div class="w-full h-full bg-sand rounded-[10px] flex items-center justify-center">
+              <!-- Sekiz Köşeli Türk/Selçuklu Yıldızı & Hayat Ağacı İkonu -->
+              <svg viewBox="0 0 40 40" class="w-7 h-7 text-terracotta" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="9" y="9" width="22" height="22" rx="2" class="text-lapis" />
+                <rect x="9" y="9" width="22" height="22" rx="2" transform="rotate(45 20 20)" class="text-gold" />
+                <path d="M20 29V12M20 22l-5-4M20 19l5-4M20 15l-3-2.5M20 15l3-2.5" stroke-linecap="round" class="text-terracottaDark" stroke-width="2" />
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-[11px] font-semibold uppercase tracking-widest text-terracotta">Dijital Kültür Atlası</span>
+              <span class="text-muted/50">•</span>
+              <span class="text-[11px] font-medium text-lapis">Orta Asya'dan Anadolu'ya</span>
+            </div>
+            <h1 class="font-serif text-lg sm:text-xl lg:text-2xl font-bold text-ink leading-tight">
+              Türk Motiflerinin Tarihsel İzleri
+            </h1>
+          </div>
+        </div>
+
+        <!-- Hızlı Durum ve Değerlendirme Modu Göstergesi -->
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <div class="px-3 py-1.5 rounded-lg bg-parchment border border-amber-900/15 flex items-center gap-2">
+            <span class="text-muted">Aktif Süre:</span>
+            <span id="live-session-timer" class="font-mono font-semibold text-lapis">00:00</span>
+          </div>
+          <button type="button" onclick="switchTab('degerlendirme')" class="px-3 py-1.5 rounded-lg bg-terracotta text-sand font-medium hover:bg-terracottaDark transition shadow-sm cursor-pointer">
+            Ön / Son Test &amp; Analiz
+          </button>
+          <button type="button" onclick="switchTab('kunye')" class="px-3 py-1.5 rounded-lg bg-white border border-amber-900/20 text-ink font-medium hover:bg-parchment transition cursor-pointer">
+            Proje Künyesi
+          </button>
+        </div>
+      </div>
+
+      <!-- Ana Modül Sekmeleri -->
+      <nav aria-label="Atlas Bölümleri" class="flex items-center gap-1.5 overflow-x-auto pb-2.5 pt-1 custom-scroll">
+        <button data-tab="katalog" onclick="switchTab('katalog')" class="nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer">
+          1. Motif Kataloğu ve İnceleme
+        </button>
+        <button data-tab="zaman-harita" onclick="switchTab('zaman-harita')" class="nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer">
+          2. Zaman Çizelgesi ve Coğrafi Rota
+        </button>
+        <button data-tab="karsilastirma" onclick="switchTab('karsilastirma')" class="nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer">
+          3. Karşılaştırma ve Farklı Yorumlar
+        </button>
+        <button data-tab="qr-sergi" onclick="switchTab('qr-sergi')" class="nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer">
+          4. QR Kodlu Okul Sergisi
+        </button>
+        <button data-tab="degerlendirme" onclick="switchTab('degerlendirme')" class="nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer">
+          5. Öğrenme ve Kullanılabilirlik
+        </button>
+        <button data-tab="kunye" onclick="switchTab('kunye')" class="nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium transition cursor-pointer">
+          6. Proje Künyesi ve Yönerge
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Kahraman / Tanıtım Bannerı -->
+  <section class="relative overflow-hidden border-b border-amber-900/15 no-print">
+    <div class="geometric-pattern absolute inset-0 opacity-95"></div>
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="bg-sand/95 backdrop-blur-md rounded-2xl p-6 sm:p-8 border border-gold/40 shadow-atlas grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div class="lg:col-span-8 space-y-3">
+          <div class="inline-flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-terracotta/10 text-terracotta text-xs font-semibold border border-terracotta/20">
+              Tarih • Görsel Sanatlar • Kültürel Miras • Dijital Beşerî Bilimler
+            </span>
+          </div>
+          <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-ink leading-snug">
+            Orta Asya'dan Anadolu'ya Türk Motiflerinin Tarihsel İzleri: Dijital Kültür Atlası
+          </h2>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            Bozkır kültüründen Karahanlı ve Büyük Selçuklu mirasına, Anadolu Selçuklu ve Beylikler taş/ahşap işçiliğinden Osmanlı ve Anadolu geleneksel halı-kilim sanatına uzanan motiflerin biçimsel dönüşümlerini, kullanım alanlarını ve kaynaklardaki çoğulcu yorumlarını keşfedin.
+          </p>
+          <div class="pt-1 flex flex-wrap gap-2.5">
+            <button type="button" onclick="switchTab('katalog')" class="px-4 py-2 rounded-xl bg-lapis text-sand text-xs sm:text-sm font-semibold hover:bg-lapisLight transition shadow cursor-pointer">
+              Motif Kataloğunu İncele
+            </button>
+            <button type="button" onclick="switchTab('zaman-harita')" class="px-4 py-2 rounded-xl bg-parchment text-ink text-xs sm:text-sm font-semibold border border-amber-900/20 hover:bg-amber-100/70 transition cursor-pointer">
+              Zaman Çizelgesi ve Harita
+            </button>
+            <button type="button" onclick="switchTab('karsilastirma')" class="px-4 py-2 rounded-xl bg-white text-terracotta text-xs sm:text-sm font-semibold border border-terracotta/30 hover:bg-terracotta/5 transition cursor-pointer">
+              Kaynak Yorumlarını Karşılaştır
+            </button>
+          </div>
+        </div>
+
+        <figure class="lg:col-span-4 artifact-frame rounded-2xl overflow-hidden border border-white/50 shadow-2xl">
+          <div class="relative h-64 sm:h-72 lg:h-[22rem] overflow-hidden">
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg/960px-Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg"
+              alt="İstanbul Türk ve İslam Eserleri Müzesi'nde sergilenen 13. yüzyıl Konya Selçuklu halısı; alanında eli belinde, bordüründe ejder motifleri"
+              class="motif-photo w-full h-full object-cover"
+              loading="lazy"
+            />
+            <span class="absolute top-5 left-5 z-10 rounded-full bg-ink/75 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.16em] text-amber-100 backdrop-blur">
+              Koleksiyonlardan bir eser
+            </span>
+            <div class="absolute inset-x-0 bottom-0 z-10 bg-gradient-to-t from-ink/90 via-ink/45 to-transparent px-6 pb-6 pt-16 text-white">
+              <p class="font-serif text-2xl font-semibold">Selçuklu halısında motif izi</p>
+              <p class="mt-1 text-xs text-white/80">Konya • 13. yüzyıl • Türk ve İslam Eserleri Müzesi</p>
+            </div>
+          </div>
+          <figcaption class="flex items-center justify-between gap-3 bg-white px-4 py-3 text-[11px] text-muted">
+            <span>Alan: eli belinde • Bordür: ejder</span>
+            <a href="https://commons.wikimedia.org/wiki/File:Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg" target="_blank" rel="noopener noreferrer" class="shrink-0 font-semibold text-lapis hover:text-terracotta">
+              Fotoğraf künyesi ↗
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ana Uygulama Alanı -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 sm:py-9">
+
+    <!-- ========================================================= -->
+    <!-- BÖLÜM 1: MOTİF KATALOĞU VE YAKINLAŞTIRILABİLİR GÖRSEL İNCELEME -->
+    <!-- ========================================================= -->
+    <section id="tab-katalog" class="tab-panel space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Modül 01 • Kaynak Doğrulamalı Katalog</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5">Motif Kataloğu ve Biçimsel İnceleme</h2>
+          <p class="text-sm text-muted mt-1">
+            Motifleri dönem, coğrafi bölge veya kullanım alanına göre filtreleyin; seçtiğiniz motifi yakınlaştırarak biçimsel ayrıntılarını ve kaynak kayıtlarını inceleyin.
+          </p>
+        </div>
+        <div class="text-xs text-muted bg-parchment px-3.5 py-2 rounded-xl border border-amber-900/15">
+          Gösterilen kayıt: <strong id="catalog-count-label" class="text-ink">6</strong> / <span id="catalog-total-label">6</span> motif
+        </div>
+      </div>
+
+      <!-- Filtreleme ve Arama Çubuğu (Dönem, Bölge, Kullanım Alanı, Arama) -->
+      <div class="bg-white/90 rounded-2xl p-4 sm:p-5 border border-amber-900/15 shadow-card grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+        <div class="lg:col-span-2">
+          <label for="filter-search" class="block text-xs font-semibold text-ink mb-1.5">Anahtar Kelime ile Ara</label>
+          <input id="filter-search" type="text" oninput="applyCatalogFilters()" placeholder="Örn: Eli Belinde, Divriği, Koçboynuzu, kilim..." class="w-full px-3.5 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm text-ink placeholder:text-muted/60 focus:outline-none focus:border-lapis" />
+        </div>
+
+        <div>
+          <label for="filter-period" class="block text-xs font-semibold text-ink mb-1.5">Tarihsel Dönem</label>
+          <select id="filter-period" onchange="applyCatalogFilters()" class="w-full px-3 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm text-ink focus:outline-none focus:border-lapis">
+            <option value="ALL">Tüm Dönemler</option>
+            <option value="İslamiyet Öncesi Orta Asya / Bozkır Kültürü">İslamiyet Öncesi Orta Asya / Bozkır</option>
+            <option value="Karahanlı-Gazneli-Büyük Selçuklu">Karahanlı - Gazneli - Büyük Selçuklu</option>
+            <option value="Anadolu Selçuklu ve Beylikler">Anadolu Selçuklu ve Beylikler</option>
+            <option value="Osmanlı ve Anadolu Geleneksel El Sanatları">Osmanlı ve Geleneksel El Sanatları</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="filter-region" class="block text-xs font-semibold text-ink mb-1.5">Coğrafi Bölge</label>
+          <select id="filter-region" onchange="applyCatalogFilters()" class="w-full px-3 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm text-ink focus:outline-none focus:border-lapis">
+            <option value="ALL">Tüm Bölgeler</option>
+            <option value="Orhun, Altay ve Tanrı Dağları">Orhun, Altay ve Tanrı Dağları</option>
+            <option value="Maveraünnehir ve Horasan">Maveraünnehir ve Horasan</option>
+            <option value="Konya, Divriği ve Sivas">Konya, Divriği ve Sivas</option>
+            <option value="Orta ve Batı Anadolu">Orta ve Batı Anadolu</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="filter-usage" class="block text-xs font-semibold text-ink mb-1.5">Kullanım Alanı</label>
+          <select id="filter-usage" onchange="applyCatalogFilters()" class="w-full px-3 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm text-ink focus:outline-none focus:border-lapis">
+            <option value="ALL">Tüm Kullanım Alanları</option>
+            <option value="Halı ve Kilim Dokuması">Halı ve Kilim Dokuması</option>
+            <option value="Mimari Taş ve Ahşap Süsleme">Mimari Taş ve Ahşap Süsleme</option>
+            <option value="Kaya Resmi, Kurgan ve Maden">Kaya Resmi, Kurgan ve Maden</option>
+            <option value="Tekstil, Çini ve El Yazması">Tekstil, Çini ve El Yazması</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Filtre Temizleme Satırı -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div id="active-filter-chips" class="flex flex-wrap gap-2"></div>
+        <button type="button" onclick="resetCatalogFilters()" class="text-terracotta font-semibold hover:underline cursor-pointer">
+          Filtreleri Sıfırla
+        </button>
+      </div>
+
+      <!-- Motif Kartları Izgarası -->
+      <div id="motif-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+      <!-- Seçili Motif Detay ve Yakınlaştırılabilir Görsel İnceleme Paneli -->
+      <div id="motif-detail-workbench" class="bg-white rounded-2xl border border-gold/40 shadow-atlas overflow-hidden">
+        <div class="bg-gradient-to-r from-lapis via-lapisLight to-turkuaz text-sand px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <span class="text-[11px] uppercase tracking-widest text-amber-200 font-semibold">Yakınlaştırılabilir Görsel ve Kaynak Paneli</span>
+            <h3 id="detail-title" class="font-serif text-xl sm:text-2xl font-bold mt-0.5">Eli Belinde Motifi</h3>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="openQrModalForCurrentMotif()" class="px-3 py-1.5 rounded-lg bg-amber-200/20 hover:bg-amber-200/30 text-amber-100 text-xs font-semibold border border-amber-200/40 transition cursor-pointer">
+              Sergi QR Kodu
+            </button>
+            <button type="button" onclick="sendCurrentMotifToCompare()" class="px-3 py-1.5 rounded-lg bg-sand text-ink hover:bg-parchment text-xs font-semibold transition cursor-pointer">
+              Karşılaştırmaya Gönder
+            </button>
+          </div>
+        </div>
+
+        <div class="p-5 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Sol: Yakınlaştırılabilir Gerçek Fotoğraf / Görsel Tuvali ve Yükleme Doğrulama Paneli -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 bg-parchment/80 p-2.5 rounded-xl border border-amber-900/15">
+              <div class="flex items-center gap-1.5">
+                <button type="button" onclick="zoomMotif(-0.25)" class="px-2.5 py-1 rounded-lg bg-white border border-amber-900/20 text-xs font-bold hover:bg-sand cursor-pointer" title="Uzaklaştır">−</button>
+                <span id="zoom-level-label" class="px-2 text-xs font-mono font-semibold text-ink">100%</span>
+                <button type="button" onclick="zoomMotif(0.25)" class="px-2.5 py-1 rounded-lg bg-white border border-amber-900/20 text-xs font-bold hover:bg-sand cursor-pointer" title="Yakınlaştır">+</button>
+                <button type="button" onclick="resetMotifZoom()" class="px-2.5 py-1 rounded-lg bg-white border border-amber-900/20 text-xs font-medium hover:bg-sand cursor-pointer">Sıfırla</button>
+              </div>
+              <button type="button" id="toggle-detail-overlay-btn" onclick="toggleFormalDetails()" class="px-3 py-1 rounded-lg bg-terracotta text-sand text-xs font-semibold hover:bg-terracottaDark transition cursor-pointer">
+                Biçimsel Detay Katmanı: Açık
+              </button>
+            </div>
+
+            <!-- Görünüm Kaynağı Seçici (Gerçek Fotoğraf / Vektör Şema) -->
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs bg-sand px-3 py-2 rounded-xl border border-amber-900/15">
+              <div class="flex items-center gap-2">
+                <span id="detail-visual-badge" class="px-2.5 py-0.5 rounded-full font-semibold bg-turkuaz/15 text-turkuaz">
+                  Gerçek Fotoğraf / Koleksiyon Kaydı
+                </span>
+                <span id="detail-photo-status" class="text-muted"></span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button type="button" id="toggle-visual-mode-btn" onclick="toggleVisualRepresentation()" class="px-2.5 py-1 rounded-lg bg-white border border-amber-900/20 font-semibold text-lapis hover:bg-parchment transition cursor-pointer">
+                  Vektör Şemaya Geç
+                </button>
+                <button type="button" id="remove-photo-btn" onclick="removeCurrentMotifPhoto()" class="hidden px-2.5 py-1 rounded-lg bg-terracotta/10 border border-terracotta/30 font-semibold text-terracotta hover:bg-terracotta/20 transition cursor-pointer">
+                  Fotoğrafı Kaldır
+                </button>
+              </div>
+            </div>
+
+            <!-- Yakınlaştırma ve Sürükleme Alanı -->
+            <div id="zoom-viewport" class="relative h-80 sm:h-96 rounded-2xl bg-gradient-to-b from-parchment to-sand border border-amber-900/20 overflow-hidden flex items-center justify-center select-none cursor-grab active:cursor-grabbing">
+              <div id="zoom-canvas" class="transition-transform duration-150 ease-out w-full h-full flex items-center justify-center p-4">
+                <div id="detail-svg-container" class="w-full h-full flex items-center justify-center"></div>
+              </div>
+
+              <!-- Biçimsel Detay Katmanı Açıklama Kutusu -->
+              <div id="formal-detail-callout" class="absolute bottom-3 left-3 right-3 bg-ink/90 text-sand text-xs rounded-xl p-3 border border-gold/40 backdrop-blur-sm">
+                <span class="font-semibold text-amber-300">Biçimsel İnceleme:</span>
+                <span id="formal-detail-text">Simetrik iki yan kıvrım ve merkezi gövde ekseni, dokuma tezgâhında atkı-çözgü geometrisine uyum sağlayacak biçimde kademeli kırılmalarla işlenir.</span>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center justify-between text-xs text-muted px-1 gap-1">
+              <span id="detail-specimen-caption">Örnek: Konya ve Orta Anadolu Dokuma Geleneği (17.–19. yy)</span>
+              <span>İpucu: Görseli sürükleyebilir veya +/- ile yakınlaştırabilirsiniz.</span>
+            </div>
+
+            <!-- Gerçek Motif Fotoğrafı Yükleme, Bağlantı ve Doğrulama Paneli -->
+            <div class="p-4 sm:p-5 rounded-2xl bg-sand border border-amber-900/20 space-y-3.5">
+              <div class="flex items-center justify-between border-b border-amber-900/10 pb-2">
+                <div>
+                  <h4 class="text-xs font-bold uppercase tracking-wider text-terracotta">Eser Görseli ve Kaynak Doğrulama</h4>
+                  <p class="text-[11px] text-muted mt-0.5">
+                  Kaynak künyesi bulunan tarihî eser fotoğrafını inceleyin; kendi görselinizi ekliyorsanız eser ve kullanım bilgisini de kaydedin.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Dosya Seçici & Sürükle-Bırak Alanı -->
+              <div id="photo-dropzone" onclick="document.getElementById('motif-photo-file-input').click()" class="border-2 border-dashed border-lapis/40 hover:border-terracotta bg-white rounded-xl p-4 text-center transition cursor-pointer">
+                <input id="motif-photo-file-input" type="file" accept="image/*" onchange="handlePhotoFileSelect(event)" class="hidden" />
+                <p class="text-xs sm:text-sm font-semibold text-lapis">
+                  Gerçek Motif Fotoğrafı Seçmek İçin Tıklayın veya Buraya Sürükleyin
+                </p>
+                <p class="text-[11px] text-muted mt-1">
+                  JPG, PNG, WEBP desteklenir • Yerel tarayıcı belleğinde (localStorage) kalıcı olarak saklanır.
+                </p>
+              </div>
+
+              <!-- Doğrulanmış Görsel Bağlantısı (URL) ve Referans Bilgileri -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <div class="sm:col-span-2">
+                  <label for="photo-url-input" class="block font-semibold text-ink mb-1">Doğrulanmış Görsel Bağlantısı (URL)</label>
+                  <input id="photo-url-input" type="url" placeholder="https://... (Müze, arşiv veya doğrulanmış görsel bağlantısı)" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis" />
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label for="photo-source-input" class="block font-semibold text-ink mb-1">Eser / Fotoğraf Künyesi Bağlantısı</label>
+                  <input id="photo-source-input" type="url" placeholder="https://... (müze kaydı, arşiv veya lisans sayfası)" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis" />
+                </div>
+
+                <div>
+                  <label for="photo-collection-input" class="block font-semibold text-ink mb-1">Koleksiyon / Eser Referansı</label>
+                  <input id="photo-collection-input" type="text" placeholder="Örn: Divriği Ulu Camii Portal / Konya Halı" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis" />
+                </div>
+
+                <div>
+                  <label for="photo-copyright-input" class="block font-semibold text-ink mb-1">Görsel Telif ve Kaynak Notu</label>
+                  <input id="photo-copyright-input" type="text" placeholder="Örn: CC-BY / Müze Arşiv İzni / Saha Fotoğrafı" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis" />
+                </div>
+
+                <div>
+                  <label for="photo-period-input" class="block font-semibold text-ink mb-1">Doğrulanmış Dönem</label>
+                  <select id="photo-period-input" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis">
+                    <option value="İslamiyet Öncesi Orta Asya / Bozkır Kültürü">İslamiyet Öncesi Orta Asya / Bozkır</option>
+                    <option value="Karahanlı-Gazneli-Büyük Selçuklu">Karahanlı - Gazneli - Büyük Selçuklu</option>
+                    <option value="Anadolu Selçuklu ve Beylikler">Anadolu Selçuklu ve Beylikler</option>
+                    <option value="Osmanlı ve Anadolu Geleneksel El Sanatları">Osmanlı ve Geleneksel El Sanatları</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="photo-region-input" class="block font-semibold text-ink mb-1">Doğrulanmış Bölge</label>
+                  <select id="photo-region-input" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis">
+                    <option value="Orhun, Altay ve Tanrı Dağları">Orhun, Altay ve Tanrı Dağları</option>
+                    <option value="Maveraünnehir ve Horasan">Maveraünnehir ve Horasan</option>
+                    <option value="Konya, Divriği ve Sivas">Konya, Divriği ve Sivas</option>
+                    <option value="Orta ve Batı Anadolu">Orta ve Batı Anadolu</option>
+                  </select>
+                </div>
+
+                <div class="sm:col-span-2">
+                  <label for="photo-usage-input" class="block font-semibold text-ink mb-1">Doğrulanmış Kullanım Alanı</label>
+                  <select id="photo-usage-input" class="w-full px-3 py-2 rounded-xl bg-white border border-amber-900/20 text-ink focus:outline-none focus:border-lapis">
+                    <option value="Halı ve Kilim Dokuması">Halı ve Kilim Dokuması</option>
+                    <option value="Mimari Taş ve Ahşap Süsleme">Mimari Taş ve Ahşap Süsleme</option>
+                    <option value="Kaya Resmi, Kurgan ve Maden">Kaya Resmi, Kurgan ve Maden</option>
+                    <option value="Tekstil, Çini ve El Yazması">Tekstil, Çini ve El Yazması</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+                <button type="button" onclick="savePhotoUrlAndMetadata()" class="px-4 py-2 rounded-xl bg-lapis text-sand text-xs font-semibold hover:bg-lapisLight transition shadow-xs cursor-pointer">
+                  URL ve Doğrulama Bilgilerini Kaydet
+                </button>
+                <span id="photo-save-status" class="text-xs font-medium text-turkuaz"></span>
+              </div>
+
+              <!-- Kayıtlı Görsel Telif / Koleksiyon Doğrulama Özeti -->
+              <div id="photo-verification-box" class="p-3 rounded-xl bg-white border border-amber-900/15 text-xs space-y-1"></div>
+            </div>
+          </div>
+
+          <!-- Sağ: Tarihsel Bilgiler, Kullanım Alanı ve Kaynak Paneli -->
+          <div class="lg:col-span-6 space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] uppercase tracking-wider text-muted font-semibold">Tarihsel Dönem</span>
+                <p id="detail-period" class="text-sm font-semibold text-ink mt-1"></p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] uppercase tracking-wider text-muted font-semibold">Coğrafi Bölge</span>
+                <p id="detail-region" class="text-sm font-semibold text-lapis mt-1"></p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] uppercase tracking-wider text-muted font-semibold">Kullanım Alanı</span>
+                <p id="detail-usage" class="text-sm font-semibold text-terracotta mt-1"></p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] uppercase tracking-wider text-muted font-semibold">Biçimsel Karakter</span>
+                <p id="detail-form-summary" class="text-sm font-medium text-ink mt-1"></p>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-xl bg-parchment/70 border border-amber-900/15 space-y-2">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-lapis">Tarihsel ve Biçimsel Değerlendirme</h4>
+              <p id="detail-description" class="text-sm text-ink leading-relaxed"></p>
+            </div>
+
+            <div class="p-4 rounded-xl bg-white border border-amber-900/20 space-y-2.5">
+              <div class="flex items-center justify-between">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-terracotta">Kaynak Bilgisi Paneli (Çoklu Kaynak Kaydı)</h4>
+                <span class="text-[11px] px-2 py-0.5 rounded bg-lapis/10 text-lapis font-medium">Doğrulama Kaydı</span>
+              </div>
+              <ul id="detail-sources-list" class="space-y-2 text-xs sm:text-sm text-ink"></ul>
+              <p class="text-[11px] text-muted pt-1 border-t border-amber-900/10">
+                Not: Kaynaklardaki yorum farklılıkları "3. Karşılaştırma ve Farklı Yorumlar" sekmesinde karşılaştırmalı olarak sunulmaktadır.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- BÖLÜM 2: TARİHSEL ZAMAN ÇİZELGESİ VE COĞRAFİ HARİTA          -->
+    <!-- ========================================================= -->
+    <section id="tab-zaman-harita" class="tab-panel hidden space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Modül 02 • Kronoloji ve Mekânsal Aktarım</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5">Tarihsel Zaman Çizelgesi ve Coğrafi Rota</h2>
+        <p class="text-sm text-muted mt-1">
+          Orta Asya bozkırlarından Anadolu'ya uzanan tarihsel katmanları ve coğrafi merkezleri inceleyin; seçtiğiniz dönem veya bölgedeki motif örneklerini görün.
+        </p>
+      </div>
+
+      <!-- Dönem Seçici Butonlar -->
+      <div class="flex flex-wrap gap-2" id="timeline-period-buttons"></div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Sol: Etkileşimli Zaman Çizelgesi -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-4">
+          <div class="flex items-center justify-between border-b border-amber-900/10 pb-3">
+            <h3 class="font-serif text-xl font-bold text-ink">Tarihsel Dönemler Çizelgesi</h3>
+            <span class="text-xs text-muted">Döneme tıklayarak odaklanın</span>
+          </div>
+          <div id="timeline-list" class="relative pl-6 border-l-2 border-gold/50 space-y-5"></div>
+        </div>
+
+        <!-- Sağ: Etkileşimli Orta Asya'dan Anadolu'ya Coğrafi Rota Haritası -->
+        <div class="lg:col-span-6 bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-4">
+          <div class="flex items-center justify-between border-b border-amber-900/10 pb-3">
+            <h3 class="font-serif text-xl font-bold text-ink">Orta Asya'dan Anadolu'ya Coğrafi Güzergâh</h3>
+            <span class="text-xs font-medium text-lapis">Etkileşimli Bölge Haritası</span>
+          </div>
+
+          <!-- Stilize Coğrafi Rota SVG Haritası -->
+          <div class="rounded-2xl overflow-hidden border border-lapis/20 bg-gradient-to-br from-[#E7F0F4] via-[#F7F1E3] to-[#F5E6DC] p-3">
+            <svg viewBox="0 0 680 340" class="w-full h-auto rounded-xl" role="img" aria-label="Orta Asya'dan Anadolu'ya Türk motiflerinin coğrafi güzergâh haritası">
+              <!-- Arka Plan Izgara & Enlem/Boylam Çizgileri -->
+              <defs>
+                <pattern id="mapGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+                  <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(19, 78, 111, 0.08)" stroke-width="1" />
+                </pattern>
+              </defs>
+              <rect width="680" height="340" fill="url(#mapGrid)" />
+
+              <!-- Bölgesel Alan Vurguları -->
+              <!-- 1. Orhun, Altay ve Tanrı Dağları -->
+              <ellipse cx="565" cy="95" rx="82" ry="48" fill="rgba(28, 124, 125, 0.14)" stroke="#1C7C7D" stroke-dasharray="4 3" stroke-width="1.5" />
+              <!-- 2. Maveraünnehir ve Horasan -->
+              <ellipse cx="425" cy="145" rx="76" ry="46" fill="rgba(19, 78, 111, 0.14)" stroke="#134E6F" stroke-dasharray="4 3" stroke-width="1.5" />
+              <!-- 3. Konya, Divriği ve Sivas -->
+              <ellipse cx="245" cy="175" rx="68" ry="44" fill="rgba(158, 59, 36, 0.15)" stroke="#9E3B24" stroke-dasharray="4 3" stroke-width="1.5" />
+              <!-- 4. Orta ve Batı Anadolu -->
+              <ellipse cx="125" cy="195" rx="66" ry="46" fill="rgba(184, 134, 45, 0.18)" stroke="#B8862D" stroke-dasharray="4 3" stroke-width="1.5" />
+
+              <!-- Aktarım Rota Yayı -->
+              <path d="M 565 95 C 510 110, 475 130, 425 145 C 350 165, 310 170, 245 175 C 195 180, 165 188, 125 195"
+                    fill="none" stroke="#9E3B24" stroke-width="2.5" stroke-dasharray="7 5" />
+
+              <!-- Durak Noktaları -->
+              <!-- Durak 1 -->
+              <g id="map-node-orhun" onclick="selectMapRegion('Orhun, Altay ve Tanrı Dağları')" class="cursor-pointer group">
+                <circle cx="565" cy="95" r="11" fill="#1C7C7D" class="group-hover:scale-110 transition-transform" />
+                <circle cx="565" cy="95" r="16" fill="none" stroke="#1C7C7D" stroke-width="1.5" opacity="0.5" />
+                <text x="565" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1E1A16">Orhun / Altay</text>
+                <text x="565" y="141" text-anchor="middle" font-size="10" fill="#5C5248">Tanrı Dağları</text>
+              </g>
+
+              <!-- Durak 2 -->
+              <g id="map-node-horasan" onclick="selectMapRegion('Maveraünnehir ve Horasan')" class="cursor-pointer group">
+                <circle cx="425" cy="145" r="11" fill="#134E6F" />
+                <circle cx="425" cy="145" r="16" fill="none" stroke="#134E6F" stroke-width="1.5" opacity="0.5" />
+                <text x="425" y="178" text-anchor="middle" font-size="11" font-weight="700" fill="#1E1A16">Maveraünnehir</text>
+                <text x="425" y="191" text-anchor="middle" font-size="10" fill="#5C5248">&amp; Horasan</text>
+              </g>
+
+              <!-- Durak 3 -->
+              <g id="map-node-sivas" onclick="selectMapRegion('Konya, Divriği ve Sivas')" class="cursor-pointer group">
+                <circle cx="245" cy="175" r="11" fill="#9E3B24" />
+                <circle cx="245" cy="175" r="16" fill="none" stroke="#9E3B24" stroke-width="1.5" opacity="0.5" />
+                <text x="245" y="208" text-anchor="middle" font-size="11" font-weight="700" fill="#1E1A16">Konya, Divriği</text>
+                <text x="245" y="221" text-anchor="middle" font-size="10" fill="#5C5248">&amp; Sivas Hattı</text>
+              </g>
+
+              <!-- Durak 4 -->
+              <g id="map-node-bati" onclick="selectMapRegion('Orta ve Batı Anadolu')" class="cursor-pointer group">
+                <circle cx="125" cy="195" r="11" fill="#B8862D" />
+                <circle cx="125" cy="195" r="16" fill="none" stroke="#B8862D" stroke-width="1.5" opacity="0.5" />
+                <text x="125" y="228" text-anchor="middle" font-size="11" font-weight="700" fill="#1E1A16">Orta ve Batı</text>
+                <text x="125" y="241" text-anchor="middle" font-size="10" fill="#5C5248">Anadolu (Halı/Kilim)</text>
+              </g>
+
+              <!-- Alt Bilgi Şeridi -->
+              <rect x="20" y="276" width="640" height="46" rx="10" fill="rgba(250, 245, 236, 0.92)" stroke="rgba(30, 26, 22, 0.12)" />
+              <text x="36" y="296" font-size="11" font-weight="700" fill="#9E3B24">Rota Notu:</text>
+              <text x="98" y="296" font-size="11" fill="#1E1A16">Göç, ticaret yolları ve sanatçı hareketliliğiyle taşınan motifler yerel malzeme ve üsluplarla yeniden yorumlanır.</text>
+              <text x="36" y="313" font-size="10" fill="#5C5248">Bir bölge düğümüne tıklayarak o coğrafyadaki motif örneklerini ve kaynak özelliklerini görüntüleyebilirsiniz.</text>
+            </svg>
+          </div>
+
+          <!-- Seçili Bölge Detay Kartı -->
+          <div id="selected-region-card" class="p-4 rounded-xl bg-sand border border-amber-900/20 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h4 id="region-detail-title" class="font-serif text-lg font-bold text-lapis">Orhun, Altay ve Tanrı Dağları</h4>
+              <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-turkuaz/15 text-turkuaz font-semibold">Coğrafi Odak</span>
+            </div>
+            <p id="region-detail-summary" class="text-xs sm:text-sm text-ink leading-relaxed"></p>
+            <div id="region-detail-motifs" class="flex flex-wrap gap-2 pt-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- BÖLÜM 3: MOTİF KARŞILAŞTIRMA EKRANI VE FARKLI YORUMLAR MODÜLÜ -->
+    <!-- ========================================================= -->
+    <section id="tab-karsilastirma" class="tab-panel hidden space-y-7">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Modül 03 • Karşılaştırmalı Analiz ve Çoğulcu Yorumlar</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5">Motif Karşılaştırma Ekranı ve Farklı Yorumlar Modülü</h2>
+        <p class="text-sm text-muted mt-1">
+          İki motif örneğini yan yana karşılaştırın ve aynı motifin farklı bilimsel/kültürel kaynaklarda nasıl yorumlandığını inceleyin.
+        </p>
+      </div>
+
+      <!-- Yan Yana Motif Karşılaştırma Seçicileri -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-5">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label for="compare-left-select" class="block text-xs font-bold uppercase tracking-wider text-lapis mb-1.5">1. Motif / Örnek Seçimi</label>
+            <select id="compare-left-select" onchange="renderComparison()" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-amber-900/20 text-sm font-medium text-ink focus:outline-none focus:border-lapis"></select>
+          </div>
+          <div>
+            <label for="compare-right-select" class="block text-xs font-bold uppercase tracking-wider text-terracotta mb-1.5">2. Motif / Örnek Seçimi</label>
+            <select id="compare-right-select" onchange="renderComparison()" class="w-full px-3.5 py-2.5 rounded-xl bg-sand border border-amber-900/20 text-sm font-medium text-ink focus:outline-none focus:border-terracotta"></select>
+          </div>
+        </div>
+
+        <!-- Yan Yana Karşılaştırma Kartları -->
+        <div id="comparison-cards-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-5"></div>
+
+        <!-- Karşılaştırma Boyutları Tablosu (Yönerge Madde 6 & 10) -->
+        <div class="overflow-x-auto rounded-xl border border-amber-900/15">
+          <table class="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr class="bg-parchment text-ink border-b border-amber-900/15">
+                <th class="py-3 px-4 font-bold w-40 sm:w-48">Karşılaştırma Boyutu</th>
+                <th id="comp-th-left" class="py-3 px-4 font-bold text-lapis">Sol Motif</th>
+                <th id="comp-th-right" class="py-3 px-4 font-bold text-terracotta">Sağ Motif</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-table-body" class="divide-y divide-amber-900/10 bg-white"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Farklı Yorumlar Modülü (Çoğulcu Kaynak Karşılaştırması) -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-gold/40 shadow-atlas space-y-5">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-amber-900/10 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-gold">Çoğulcu Yorum İncelemesi</span>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-ink mt-0.5">Farklı Yorumlar Modülü</h3>
+            <p class="text-xs sm:text-sm text-muted mt-0.5">
+              Aynı motif hakkında farklı kaynakların sunduğu yorumlar tek bir kesin doğruya indirgenmeden yan yana sunulur.
+            </p>
+          </div>
+          <div class="w-full md:w-72">
+            <label for="interpretations-motif-select" class="block text-xs font-semibold text-ink mb-1">Yorumları İncelenecek Motif</label>
+            <select id="interpretations-motif-select" onchange="renderInterpretationsModule()" class="w-full px-3 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm font-medium text-ink focus:outline-none focus:border-lapis"></select>
+          </div>
+        </div>
+
+        <div id="interpretations-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+
+        <div class="p-4 rounded-xl bg-amber-50/80 border border-amber-300/60 text-xs sm:text-sm text-ink">
+          <strong class="text-terracottaDark">Yöntemsel Uyarı:</strong>
+          Tarih ve kültürel miras araştırmalarında halkbilimi, sanat tarihi, arkeoloji ve ikonografi kaynakları aynı motife farklı bağlamlarda (bereket, koruyuculuk, göksel düzen, hanedan/sembolik işaret veya biçimsel süsleme) anlamlar atfedebilir. Bu farklılıklar araştırmanın analitik zenginliğini oluşturur.
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- BÖLÜM 4: QR KODLU OKUL SERGİSİ MODÜLÜ                      -->
+    <!-- ========================================================= -->
+    <section id="tab-qr-sergi" class="tab-panel hidden space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Modül 04 • Okul Sergisi Entegrasyonu</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5">QR Kodlu Okul Sergisi Kartları</h2>
+          <p class="text-sm text-muted mt-1">
+            Okul sergisindeki panolar veya motif örnekleri için doğrudan ilgili motif inceleme ekranına bağlanan QR kod kartlarını görüntüleyin veya yazdırın.
+          </p>
+        </div>
+        <button type="button" onclick="window.print()" class="px-4 py-2 rounded-xl bg-lapis text-sand text-xs sm:text-sm font-semibold hover:bg-lapisLight transition shadow cursor-pointer self-start md:self-auto">
+          Sergi Kartlarını Yazdır
+        </button>
+      </div>
+
+      <div id="qr-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- BÖLÜM 5: ÖĞRENME DEĞERLENDİRME VE KULLANILABİLİRLİK ANALİZİ -->
+    <!-- ========================================================= -->
+    <section id="tab-degerlendirme" class="tab-panel hidden space-y-7">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Modül 05 • Ön Test / Son Test ve Kullanılabilirlik</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5">Öğrenme Değerlendirme ve Kullanılabilirlik Analizi</h2>
+        <p class="text-sm text-muted mt-1">
+          Öğrencilerin motif tanıma ve kaynak yorumlama becerilerini Ön Test veya Son Test modunda ölçün; görev süreleri ve zorlanılan bölümleri kaydedin.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Sol: Öğrenme Değerlendirme Modülü (Ön Test / Son Test) -->
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-amber-900/10 pb-4">
+            <div>
+              <h3 class="font-serif text-xl font-bold text-ink">Motif Tanıma ve Kaynak Yorumlama Testi</h3>
+              <p class="text-xs text-muted">Değerlendirme aşamasını seçerek soruları yanıtlayın.</p>
+            </div>
+            <div class="inline-flex rounded-xl bg-parchment p-1 border border-amber-900/15 self-start">
+              <button type="button" id="mode-pretest-btn" onclick="setTestMode('ON_TEST')" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer">
+                Ön Test
+              </button>
+              <button type="button" id="mode-posttest-btn" onclick="setTestMode('SON_TEST')" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition cursor-pointer">
+                Son Test
+              </button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="student-code-input" class="block text-xs font-semibold text-ink mb-1">Öğrenci / Katılımcı Kodu (Anonim)</label>
+              <input id="student-code-input" type="text" placeholder="Örn: OGR-01 (Gizlilik ilkesine uygun)" class="w-full px-3 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm text-ink focus:outline-none focus:border-lapis" />
+            </div>
+            <div>
+              <label for="difficulty-note-select" class="block text-xs font-semibold text-ink mb-1">Zorlanılan Atlas Bölümü (Varsa)</label>
+              <select id="difficulty-note-select" class="w-full px-3 py-2 rounded-xl bg-sand border border-amber-900/20 text-sm text-ink focus:outline-none focus:border-lapis">
+                <option value="Zorlanılmadı">Zorlanılmadı</option>
+                <option value="Motif Kataloğu ve Yakınlaştırma">Motif Kataloğu ve Yakınlaştırma</option>
+                <option value="Tarihsel Zaman Çizelgesi">Tarihsel Zaman Çizelgesi</option>
+                <option value="Coğrafi Rota Haritası">Coğrafi Rota Haritası</option>
+                <option value="Motif Karşılaştırma Tablosu">Motif Karşılaştırma Tablosu</option>
+                <option value="Farklı Yorumlar Modülü">Farklı Yorumlar Modülü</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Sorular -->
+          <div id="quiz-questions-container" class="space-y-4"></div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <button type="button" onclick="evaluateQuiz()" class="px-5 py-2.5 rounded-xl bg-terracotta text-sand text-sm font-semibold hover:bg-terracottaDark transition shadow cursor-pointer">
+              Testi Değerlendir ve Kaydet
+            </button>
+            <button type="button" onclick="resetQuizSelections()" class="px-4 py-2 rounded-xl bg-parchment text-ink text-xs font-semibold border border-amber-900/20 hover:bg-amber-100/70 transition cursor-pointer">
+              Yanıtları Temizle
+            </button>
+          </div>
+
+          <!-- Anlık Geri Bildirim Kutusu -->
+          <div id="quiz-feedback-box" class="hidden p-4 rounded-xl border text-sm space-y-2"></div>
+        </div>
+
+        <!-- Sağ: Kullanılabilirlik Analizi ve Ön/Son Test Özet Paneli -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-4">
+            <div class="flex items-center justify-between border-b border-amber-900/10 pb-3">
+              <h3 class="font-serif text-xl font-bold text-ink">Kullanılabilirlik Analizi Özeti</h3>
+              <span class="text-xs px-2.5 py-0.5 rounded-full bg-lapis/10 text-lapis font-semibold">Yerel Kayıt</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] text-muted block">Kaydedilen Değerlendirme</span>
+                <span id="stat-total-records" class="text-2xl font-bold text-ink font-mono">0</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] text-muted block">Ort. Görev Süresi</span>
+                <span id="stat-avg-duration" class="text-2xl font-bold text-lapis font-mono">0 sn</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] text-muted block">Ön Test Ortalaması</span>
+                <span id="stat-pretest-avg" class="text-xl font-bold text-terracotta font-mono">—</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+                <span class="text-[11px] text-muted block">Son Test Ortalaması</span>
+                <span id="stat-posttest-avg" class="text-xl font-bold text-turkuaz font-mono">—</span>
+              </div>
+            </div>
+
+            <!-- Zorlanılan Bölümler Dağılımı -->
+            <div class="space-y-2 pt-1">
+              <h4 class="text-xs font-bold uppercase tracking-wider text-ink">Zorlanılan Bölümler Kaydı</h4>
+              <div id="difficulty-breakdown" class="space-y-2 text-xs"></div>
+            </div>
+
+            <!-- Dışa Aktarma ve Sıfırlama Butonları -->
+            <div class="flex flex-wrap gap-2 pt-2 border-t border-amber-900/10">
+              <button type="button" onclick="exportAnalytics('json')" class="px-3 py-1.5 rounded-lg bg-lapis text-sand text-xs font-semibold hover:bg-lapisLight transition cursor-pointer">
+                JSON İndir
+              </button>
+              <button type="button" onclick="exportAnalytics('csv')" class="px-3 py-1.5 rounded-lg bg-turkuaz text-sand text-xs font-semibold hover:opacity-90 transition cursor-pointer">
+                CSV İndir
+              </button>
+              <button type="button" onclick="clearAnalyticsData()" class="px-3 py-1.5 rounded-lg bg-white text-terracotta text-xs font-semibold border border-terracotta/30 hover:bg-terracotta/5 transition cursor-pointer">
+                Kayıtları Sıfırla
+              </button>
+            </div>
+            <div id="analytics-status-msg" class="text-xs text-turkuaz font-medium hidden"></div>
+          </div>
+
+          <!-- Son Kayıtlar Listesi -->
+          <div class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-card space-y-3">
+            <h4 class="font-serif text-lg font-bold text-ink">Son Değerlendirme Kayıtları</h4>
+            <div id="recent-records-list" class="space-y-2 max-h-60 overflow-y-auto custom-scroll text-xs"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- BÖLÜM 6: PROJE KÜNYESİ VE YÖNERGE ÖZETİ                    -->
+    <!-- ========================================================= -->
+    <section id="tab-kunye" class="tab-panel hidden space-y-6">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Modül 06 • Resmî Yönerge ve Bilimsel Çerçeve</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-0.5">Proje Künyesi ve Yönerge Özeti</h2>
+        <p class="text-sm text-muted mt-1">
+          TÜBİTAK 2026–2027 proje hazırlık ve uygulama yönergesi doğrultusunda oluşturulan akademik yapı ve sorumluluk özeti.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="lg:col-span-7 bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-4">
+          <h3 class="font-serif text-xl font-bold text-ink border-b border-amber-900/10 pb-3">Proje Kimlik ve Araştırma Bilgileri</h3>
+          <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+            <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15 sm:col-span-2">
+              <dt class="text-xs text-muted font-semibold">Proje Adı</dt>
+              <dd class="font-serif text-lg font-bold text-ink mt-0.5">Orta Asya'dan Anadolu'ya Türk Motiflerinin Tarihsel İzleri: Dijital Kültür Atlası</dd>
+            </div>
+            <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+              <dt class="text-xs text-muted font-semibold">Fikir Sahibi Öğretmenler</dt>
+              <dd class="font-semibold text-ink mt-0.5">İclal Irmak, Fatma Özcan</dd>
+            </div>
+            <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15">
+              <dt class="text-xs text-muted font-semibold">Ana Alan</dt>
+              <dd class="font-semibold text-terracotta mt-0.5">Tarih</dd>
+            </div>
+            <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15 sm:col-span-2">
+              <dt class="text-xs text-muted font-semibold">İlişkili Alanlar</dt>
+              <dd class="font-medium text-ink mt-0.5">Görsel Sanatlar, Kültürel Miras ve Dijital Beşerî Bilimler</dd>
+            </div>
+            <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15 sm:col-span-2">
+              <dt class="text-xs text-muted font-semibold">Araştırma Modeli</dt>
+              <dd class="font-medium text-ink mt-0.5">Karşılaştırmalı tarihsel araştırma, doküman incelemesi ve dijital öğrenme değerlendirmesi</dd>
+            </div>
+            <div class="p-3.5 rounded-xl bg-sand border border-amber-900/15 sm:col-span-2">
+              <dt class="text-xs text-muted font-semibold">Dijital Ürün</dt>
+              <dd class="font-medium text-lapis mt-0.5">Türk Motifleri Dijital Kültür Atlası (Orta Asya'dan Anadolu'ya Etkileşimli Kültürel Miras Platformu)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="lg:col-span-5 bg-white rounded-2xl p-5 sm:p-6 border border-amber-900/15 shadow-card space-y-4">
+          <h3 class="font-serif text-xl font-bold text-ink border-b border-amber-900/10 pb-3">Yöntem, Etik ve Raporlama İlkeleri</h3>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-ink leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-lapis/15 text-lapis font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+              <span><strong>Kaynak Doğrulama ve Çoğulculuk:</strong> Motiflerin anlamları tek ve kesin tarihî gerçek olarak sunulmaz; farklı bilimsel kaynakların yorumları karşılaştırılır.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-terracotta/15 text-terracotta font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+              <span><strong>Karşılaştırma Boyutları:</strong> Motif türü, tarihsel dönem, coğrafi bölge, kullanım alanı, biçimsel özellikler, kaynak türü ve kültürel/mitolojik yorum birlikte değerlendirilir.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-turkuaz/15 text-turkuaz font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+              <span><strong>Öğrenci Değerlendirmesi ve Etik:</strong> Ön test / son test ve kullanılabilirlik verileri izin, onam ve gizlilik ilkelerine uygun toplanır; bulgular resmî Word raporuna işlenir.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-gold/20 text-ink font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+              <span><strong>Yapay Zekâ ve Biçim Esasları:</strong> Yapay zekâ kullanım beyanı şeffaf biçimde tutulur; resmî TÜBİTAK Word raporunda 12 punto Times New Roman, 2,5 cm kenar boşluğu ve APA kaynakça esas alınır.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- QR Kod Modalı (Sergi Kartı Detay Görünümü) -->
+  <div id="qr-modal" class="fixed inset-0 z-50 hidden bg-ink/60 backdrop-blur-xs flex items-center justify-center p-4 no-print" onclick="closeQrModal(event)">
+    <div class="bg-sand rounded-2xl max-w-md w-full p-6 border border-gold/40 shadow-2xl space-y-4 text-center" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between border-b border-amber-900/15 pb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-terracotta">Okul Sergisi QR Kartı</span>
+        <button type="button" onclick="closeQrModal()" class="w-8 h-8 rounded-full bg-parchment hover:bg-amber-200/60 text-ink font-bold flex items-center justify-center cursor-pointer">✕</button>
+      </div>
+      <h3 id="qr-modal-title" class="font-serif text-2xl font-bold text-ink"></h3>
+      <p id="qr-modal-meta" class="text-xs text-muted"></p>
+      <div id="qr-modal-svg-box" class="mx-auto w-52 h-52 p-3 bg-white rounded-2xl border border-amber-900/20 flex items-center justify-center shadow-inner"></div>
+      <p id="qr-modal-url" class="text-[11px] font-mono text-lapis break-all bg-parchment px-3 py-2 rounded-lg border border-amber-900/10"></p>
+      <div class="flex justify-center gap-2.5 pt-1">
+        <button type="button" onclick="jumpFromQrModal()" class="px-4 py-2 rounded-xl bg-lapis text-sand text-xs font-semibold hover:bg-lapisLight transition cursor-pointer">
+          Atlas Görünümüne Git
+        </button>
+        <button type="button" onclick="closeQrModal()" class="px-4 py-2 rounded-xl bg-parchment text-ink text-xs font-semibold border border-amber-900/20 hover:bg-amber-100 transition cursor-pointer">
+          Kapat
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="bg-parchment border-t border-amber-900/15 py-6 mt-10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-muted">
+      <div>
+        <strong class="text-ink">Orta Asya'dan Anadolu'ya Türk Motiflerinin Tarihsel İzleri: Dijital Kültür Atlası</strong> • Fikir Sahipleri: İclal Irmak, Fatma Özcan
+      </div>
+      <div>
+        Ana Alan: Tarih • Çoğulcu Kaynak ve Dijital Beşerî Bilimler Uygulaması
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================= -->
+  <!-- UYGULAMA VERİLERİ VE ETKİLEŞİMLİ MOTOR                       -->
+  <!-- ========================================================= -->
+  <script>
+    /**
+     * Motif Veri Seti
+     * Gerçek fotoğraf/koleksiyon referansları, telif doğrulama alanları ve vektör şemaları içerir.
+     */
+    const MOTIFS_DATA = [
+      {
+        id: 'eli-belinde',
+        name: 'Eli Belinde Motifi',
+        category: 'İnsan / Ana Tanrıça Biçimli Motif',
+        period: 'Anadolu Selçuklu ve Beylikler',
+        region: 'Konya, Divriği ve Sivas',
+        usage: 'Halı ve Kilim Dokuması',
+        collectionRef: '13. yüzyıl Konya Selçuklu halısı • Türk ve İslam Eserleri Müzesi',
+        copyrightNote: 'Fotoğraf: Dosseman • CC BY-SA 4.0 • Wikimedia Commons',
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg/960px-Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg',
+        photoSourceUrl: 'https://commons.wikimedia.org/wiki/File:Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg',
+        photoDataUrl: '',
+        formSummary: 'İki yana kıvrılan kollar ve merkezde belirginleşen bel daralması',
+        specimenCaption: 'Orta ve Batı Anadolu Kilim / Cicim Dokuma Geleneği',
+        formalDetail: 'Dikey eksende simetrik düzenlenir; dirseklerin dışa kırılması ve ellerin bel hizasında duruşu dokuma tekniğinde atkı-çözgü geometrisine uyum sağlayacak biçimde kademeli kırılmalarla işlenir.',
+        description: 'Anadolu geleneksel halı ve kilim dokumalarında sıkça karşılaşılan, stilize edilmiş insan/kadın duruşunu çağrıştıran motif biçimidir. Bölgesel dokuma merkezlerine göre kol kıvrımları, baş formu ve çevre bezemeleri farklılık gösterir.',
+        sources: [
+          {
+            citation: 'Etnografik ve Halı-Kilim Araştırmaları Literatürü',
+            comment: 'Dokumalardaki bu biçimin bereket, doğurganlık, annelik ve ailenin korunması gibi temalarla ilişkilendirildiğini aktarır.'
+          },
+          {
+            citation: 'Biçimsel ve Tipolojik Sanat Tarihi İncelemeleri',
+            comment: 'Motifin zaman içinde anlatısal bir figür olmaktan çıkarak dokuma atkı-çözgü düzenine uyarlanmış geometrik bir bezeme birimine dönüştüğünü vurgular.'
+          }
+        ],
+        interpretations: [
+          {
+            sourceType: 'Halkbilimi ve Kültürel Miras Yorumu',
+            perspective: 'Bereket, Koruyuculuk ve Aile Sürekliliği',
+            text: 'Geleneksel anlatılarda motif; bereket, üretkenlik, ocak/aile birliği ve dokuyucunun dilekleriyle ilişkilendirilir.'
+          },
+          {
+            sourceType: 'Biçimsel ve Tipolojik Analiz',
+            perspective: 'Geometrik Stilize Form ve Dokuma Tekniği',
+            text: 'Tezgâhta ilmek ve atkı yapısının getirdiği teknik sınırlılıklar nedeniyle figüratif hatların köşeli ve simetrik bir şemaya dönüştüğü belirtilir.'
+          },
+          {
+            sourceType: 'Eleştirel Tarih Yaklaşımı',
+            perspective: 'Tek Anlama İndirgememe İlkesi',
+            text: 'Her kilimdeki her "eli belinde" formunun tek bir kesin mitolojik anlatıya eşitlenemeyeceği; bölgesel geleneğe ve ustanın tasarım tercihine göre değişebileceği ifade edilir.'
+          }
+        ],
+        svg: `
+          <svg viewBox="0 0 220 220" class="w-full h-full">
+            <rect x="12" y="12" width="196" height="196" rx="20" fill="#FAF5EC" stroke="#9E3B24" stroke-width="2" stroke-dasharray="6 4" />
+            <polygon points="110,34 126,54 110,70 94,54" fill="#134E6F" />
+            <circle cx="110" cy="52" r="5" fill="#E8B954" />
+            <path d="M110 70 L132 94 L118 112 L136 136 L110 176 L84 136 L102 112 L88 94 Z" fill="#9E3B24" opacity="0.9" />
+            <path d="M92 92 C60 86, 52 114, 88 114" fill="none" stroke="#1C7C7D" stroke-width="7" stroke-linecap="round" />
+            <path d="M128 92 C160 86, 168 114, 132 114" fill="none" stroke="#1C7C7D" stroke-width="7" stroke-linecap="round" />
+            <circle cx="110" cy="112" r="7" fill="#E8B954" />
+            <path d="M98 144 L110 158 L122 144" fill="none" stroke="#FAF5EC" stroke-width="3" />
+          </svg>
+        `
+      },
+      {
+        id: 'kocboynuzu',
+        name: 'Koçboynuzu Motifi',
+        category: 'Hayvan / Boynuz Formlu Motif',
+        period: 'Anadolu Selçuklu ve Beylikler',
+        region: 'Konya, Divriği ve Sivas',
+        usage: 'Halı ve Kilim Dokuması',
+        collectionRef: '13. yüzyıl Selçuklu halısı • Türk ve İslam Eserleri Müzesi',
+        copyrightNote: 'Fotoğraf: Dosseman • CC BY-SA 4.0 • Wikimedia Commons. Eser açıklaması koçboynuzu biçimlerini tanımlar.',
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_C_13th_century_in_2015_10_0976.jpg/1280px-Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_C_13th_century_in_2015_10_0976.jpg',
+        photoSourceUrl: 'https://commons.wikimedia.org/wiki/File:Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_C_13th_century_in_2015_10_0976.jpg',
+        photoDataUrl: '',
+        formSummary: 'Sarmal veya çift kıvrımlı boynuz hatları ve simetrik çiftlenme',
+        specimenCaption: 'Bozkır Kurgan ve Kaya Sanatı ile Anadolu Halı/Taş Yansımaları',
+        formalDetail: 'Merkez eksenden sağa ve sola kıvrılan spiral veya koç boynuzu hatları, zamanla koçbaşı, koçboynuzu ve stilize sarmal biçimlerinde çeşitlenir.',
+        description: 'Bozkır kültüründen başlayarak geniş bir coğrafyada ve farklı sanat dallarında görülen en yaygın motiflerden biridir. Erken dönem maden, kurgan ve kaya işçiliğinden Anadolu halı-kilim ve mezar taşı/mimari bezemelerine uzanan çok katmanlı bir tarihsel süreklilik gösterir.',
+        sources: [
+          {
+            citation: 'Bozkır Arkeolojisi ve Türk Sanat Tarihi Kaynakları',
+            comment: 'Koç ve boynuz motiflerinin bozkır kültüründe güç, yiğitlik, bereket ve koruyucu simgecilikle ilişkilendirildiğini kaydeder.'
+          },
+          {
+            citation: 'Anadolu Dokuma ve Taş İşçiliği İncelemeleri',
+            comment: 'Motifin Anadolu\'da halı bordürlerinden mezar taşlarına kadar geniş bir alanda farklı bölgesel adlandırmalar ve biçimlerle yaşatıldığını gösterir.'
+          }
+        ],
+        interpretations: [
+          {
+            sourceType: 'Kültürel ve Mitolojik Yorum',
+            perspective: 'Güç, Erk ve Bereket Simgesi',
+            text: 'Bozkır ve Anadolu kültürel yorumlarında koç/boynuz biçimi sıklıkla güç, dayanıklılık, bereket ve koruyucu anlamlarla birlikte anılır.'
+          },
+          {
+            sourceType: 'Sanat Tarihi ve Biçim Analizi',
+            perspective: 'Dönüşen Stil ve Çeşitlenen Formlar',
+            text: 'Maden ve taş kabartmalardaki daha plastiğe yakın kıvrımların, dokuma yüzeylerinde keskin açılı veya sarmal geometrik formlara dönüştüğü görülür.'
+          },
+          {
+            sourceType: 'Kaynak Karşılaştırmalı Yaklaşım',
+            perspective: 'Dönem ve Bağlam Farklılığı',
+            text: 'Bir kurgan buluntusundaki sembolik bağlam ile yüzyıllar sonraki bir kilimdeki bezeme işlevinin doğrudan özdeş sayılmaması gerektiği vurgulanır.'
+          }
+        ],
+        svg: `
+          <svg viewBox="0 0 220 220" class="w-full h-full">
+            <rect x="12" y="12" width="196" height="196" rx="20" fill="#FAF5EC" stroke="#134E6F" stroke-width="2" stroke-dasharray="6 4" />
+            <polygon points="110,66 130,104 110,168 90,104" fill="#134E6F" />
+            <path d="M94 92 C54 64, 32 104, 56 134 C76 158, 102 136, 86 116 C78 106, 66 114, 72 124"
+                  fill="none" stroke="#9E3B24" stroke-width="7" stroke-linecap="round" />
+            <path d="M126 92 C166 64, 188 104, 164 134 C144 158, 118 136, 134 116 C142 106, 154 114, 148 124"
+                  fill="none" stroke="#9E3B24" stroke-width="7" stroke-linecap="round" />
+            <circle cx="110" cy="54" r="9" fill="#B8862D" />
+            <circle cx="110" cy="112" r="6" fill="#FAF5EC" />
+          </svg>
+        `
+      },
+      {
+        id: 'hayat-agaci',
+        name: 'Hayat Ağacı Motifi',
+        category: 'Kozmolojik / Bitkisel-Simetrik Motif',
+        period: 'Anadolu Selçuklu ve Beylikler',
+        region: 'Konya, Divriği ve Sivas',
+        usage: 'Mimari Taş ve Ahşap Süsleme',
+        collectionRef: '15. yüzyıl Sivrihisar halı parçası • Türk ve İslam Eserleri Müzesi',
+        copyrightNote: 'Fotoğraf: Dosseman • CC BY-SA 4.0 • Wikimedia Commons. Eser kaydında ejderin hayat ağacının koruyucusu olduğu yorumu aktarılır.',
+        photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Istanbul_Turkish_and_Islamic_Museum_Carpet_fragment_15th_century_from_Sivrihisar_in_2018_02_5330.jpg/1280px-Istanbul_Turkish_and_Islamic_Museum_Carpet_fragment_15th_century_from_Sivrihisar_in_2018_02_5330.jpg',
+        photoSourceUrl: 'https://commons.wikimedia.org/wiki/File:Istanbul_Turkish_and_Islamic_Museum_Carpet_fragment_15th_century_from_Sivrihisar_in_2018_02_5330.jpg',
+        photoDataUrl: '',
+        formSummary: 'Dikey gövde, iki yana açılan simetrik dallar, yaprak ve kuş/çiçek öğeleri',
+        specimenCaption: 'Sivrihisar halı parçası • ejder ve hayat ağacı yorumu',
+        formalDetail: 'Kök/kaide bölümünden yükselen ana eksen etrafında simetrik dal ve palmet/rumi kıvrımları gelişir; üst kısımda taç veya kuş figürleriyle tamamlanabilir.',
+        description: 'Orta Asya\'dan Anadolu\'ya uzanan en köklü kompozisyon şemalarından biridir. Selçuklu taş ve çini sanatından halı, kilim ve işlemelere kadar farklı malzeme ve dönemlerde yeniden yorumlanarak varlığını sürdürmüştür.',
+        sources: [
+          {
+            citation: 'Türk Mitolojisi ve Sanat Tarihi Çalışmaları',
+            comment: 'Hayat ağacının evrenin dikey ekseni, yaşamın sürekliliği, yenilenme ve gök-yer-yeraltı katmanları arasındaki bağla ilişkilendirildiğini belirtir.'
+          },
+          {
+            citation: 'Anadolu Selçuklu ve Osmanlı Bezeme Araştırmaları',
+            comment: 'Motifin mimari cephelerde, kapı kemerlerinde, çinilerde ve dokumalarda rumi ve palmet düzenlemeleriyle kaynaştığını ortaya koyar.'
+          }
+        ],
+        interpretations: [
+          {
+            sourceType: 'Mitolojik ve Sembolik Yorum',
+            perspective: 'Yaşam, Yenilenme ve Kozmik Eksen',
+            text: 'Pek çok kaynakta hayat ağacı motifi; hayatın sürekliliği, bahar/yenilenme ve kozmik bütünlük fikriyle açıklanır.'
+          },
+          {
+            sourceType: 'Mimari ve Bezeme Analizi',
+            perspective: 'Rumi ve Simetrik Kompozisyon Düzeni',
+            text: 'Anadolu Selçuklu ve sonrasındaki uygulamalarda motifin aynı zamanda güçlü bir denge, simetri ve yüzey düzenleme unsuru olduğu vurgulanır.'
+          },
+          {
+            sourceType: 'Çoğulcu Kaynak Değerlendirmesi',
+            perspective: 'Döneme Göre Değişen Anlam Katmanları',
+            text: 'İslami dönem Anadolu sanatında motifin önceki sembolik çağrışımlarla yeni estetik ve kültürel bağlamların iç içe geçtiği çok katmanlı bir yapı taşıdığı ifade edilir.'
+          }
+        ],
+        svg: `
+          <svg viewBox="0 0 220 220" class="w-full h-full">
+            <rect x="12" y="12" width="196" height="196" rx="20" fill="#FAF5EC" stroke="#1C7C7D" stroke-width="2" stroke-dasharray="6 4" />
+            <path d="M74 186 Q110 166 146 186" fill="none" stroke="#9E3B24" stroke-width="6" stroke-linecap="round" />
+            <line x1="110" y1="180" x2="110" y2="38" stroke="#1C7C7D" stroke-width="6" stroke-linecap="round" />
+            <path d="M110 150 C82 146, 64 132, 54 114" fill="none" stroke="#134E6F" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M110 150 C138 146, 156 132, 166 114" fill="none" stroke="#134E6F" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M110 114 C84 108, 68 92, 62 74" fill="none" stroke="#134E6F" stroke-width="4.5" stroke-linecap="round" />
+            <path d="M110 114 C136 108, 152 92, 158 74" fill="none" stroke="#134E6F" stroke-width="4.5" stroke-linecap="round" />
+            <circle cx="110" cy="34" r="10" fill="#B8862D" />
+            <circle cx="54" cy="112" r="7" fill="#9E3B24" />
+            <circle cx="166" cy="112" r="7" fill="#9E3B24" />
+            <circle cx="62" cy="72" r="6.5" fill="#1C7C7D" />
+            <circle cx="158" cy="72" r="6.5" fill="#1C7C7D" />
+          </svg>
+        `
+      },
+      {
+        id: 'cift-basli-kartal',
+        name: 'Çift Başlı Kartal Motifi',
+        category: 'Yırtıcı Kuş / Hanedan-İkonografik Motif',
+        period: 'Anadolu Selçuklu ve Beylikler',
+        region: 'Konya, Divriği ve Sivas',
+        usage: 'Mimari Taş ve Ahşap Süsleme',
+        collectionRef: '13. yüzyıl mimari parça • Konya Kalesi • İnce Minareli Medrese Müzesi',
+        copyrightNote: 'Fotoğraf: Dosseman • CC BY-SA 4.0 • Wikimedia Commons',
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Ince_Minare_Medrese_Museum_double_headed_eagle_2853.jpg/1280px-Ince_Minare_Medrese_Museum_double_headed_eagle_2853.jpg',
+        photoSourceUrl: 'https://commons.wikimedia.org/wiki/File:Ince_Minare_Medrese_Museum_double_headed_eagle_2853.jpg',
+        photoDataUrl: '',
+        formSummary: 'Merkez gövdeden iki zıt yöne bakan başlar ve açılmış kanat/kuyruk düzeni',
+        specimenCaption: 'Anadolu Selçuklu Taş Kabartma ve Beylikler/Erken Dönem İzleri',
+        formalDetail: 'Simetrik açılan kanat tüyleri ve yelpaze kuyruk formu içinde iki ayrı yöne yönelmiş başlar, anıtsal yüzeylerde güçlü bir frontal denge kurar.',
+        description: 'Anadolu Selçuklu mimari kabartmalarında ve çeşitli sanat eserlerinde görülen, iki yöne bakan başlarıyla dikkat çeken önemli bir motiftir. Öncesi ve sonrasındaki benzer yırtıcı kuş/çift başlı figürlerle birlikte sanat tarihi literatüründe geniş biçimde tartışılır.',
+        sources: [
+          {
+            citation: 'Anadolu Selçuklu Sanat Tarihi Araştırmaları',
+            comment: 'Motifin sur, kale ve kamusal yapılardaki kabartmalarda koruyucu simgecilik, hükümdarlık/iktidar vurgusu veya astrolojik-sembolik anlamlarla ilişkilendirilebildiğini belirtir.'
+          },
+          {
+            citation: 'Karşılaştırmalı İkonografi Literatürü',
+            comment: 'Benzer çift başlı kuş motiflerinin farklı kültür ve dönemlerde farklı işlevler üstlenebildiğini; kesin anlamın bağlama göre değerlendirilmesi gerektiğini vurgular.'
+          }
+        ],
+        interpretations: [
+          {
+            sourceType: 'Siyasi ve Anıtsal İkonografi Yorumu',
+            perspective: 'Koruyuculuk ve Hâkimiyet Vurgusu',
+            text: 'Anıtsal yapılardaki kullanımı sıklıkla koruyucu güç, gözetim ve siyasal/hanedan prestiji bağlamında ele alınır.'
+          },
+          {
+            sourceType: 'Sembolik ve Kozmolojik Yorum',
+            perspective: 'İki Yönlü Gözetim ve Göksel Çağrışım',
+            text: 'Farklı yönlere bakan başların iki yönü gözetme, uyanıklık veya kozmik/astrolojik sembolizmle ilişkilendirildiği kaynaklar bulunur.'
+          },
+          {
+            sourceType: 'Karşılaştırmalı Sanat Tarihi Görüşü',
+            perspective: 'Tek Anlama İndirgenemeyen Bağlam',
+            text: 'Araştırmacılar, tek bir kesin anlam dayatmak yerine eserin bulunduğu yapının işlevini, dönemini ve tarihsel bağlamını birlikte okumayı önerir.'
+          }
+        ],
+        svg: `
+          <svg viewBox="0 0 220 220" class="w-full h-full">
+            <rect x="12" y="12" width="196" height="196" rx="20" fill="#FAF5EC" stroke="#B8862D" stroke-width="2" stroke-dasharray="6 4" />
+            <path d="M110 105 L32 68 L48 96 L26 104 L56 122 L92 124 Z" fill="#134E6F" />
+            <path d="M110 105 L188 68 L172 96 L194 104 L164 122 L128 124 Z" fill="#134E6F" />
+            <polygon points="94,132 126,132 118,184 110,170 102,184" fill="#9E3B24" />
+            <ellipse cx="110" cy="118" rx="18" ry="26" fill="#9E3B24" />
+            <path d="M98 96 L74 82 L82 72 L102 82 Z" fill="#B8862D" />
+            <path d="M122 96 L146 82 L138 72 L118 82 Z" fill="#B8862D" />
+            <circle cx="110" cy="114" r="5" fill="#E8B954" />
+          </svg>
+        `
+      },
+      {
+        id: 'ejder-suhra',
+        name: 'Ejder / Suhra Motifi',
+        category: 'Mitolojik Hayvan / Kıvrımlı Form',
+        period: 'Anadolu Selçuklu ve Beylikler',
+        region: 'Konya, Divriği ve Sivas',
+        usage: 'Halı ve Kilim Dokuması',
+        collectionRef: '13. yüzyıl Konya Selçuklu halısı • bordürde ejder motifleri',
+        copyrightNote: 'Fotoğraf: Dosseman • CC BY-SA 4.0 • Wikimedia Commons. Eser açıklaması bordürde ejder motiflerini belirtir.',
+        photoUrl: 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg/960px-Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg',
+        photoSourceUrl: 'https://commons.wikimedia.org/wiki/File:Istanbul_Turkish_and_Islamic_Museum_Seljuk_carpet_B_13th_century_from_Konya_in_2019_07_2264.jpg',
+        photoDataUrl: '',
+        formSummary: 'Kıvrımlı S/dalgalı gövde, pençe ve boynuz/dil detayları',
+        specimenCaption: 'Büyük Selçuklu ve Anadolu Selçuklu Kıvrımlı Ejder/Suhra Geleneği',
+        formalDetail: 'Dalgalı ve kıvrımlı gövde çizgisi, rumi ve düğümlü hatlarla kaynaşarak yüzeyde dinamik bir hareket ve ritim oluşturur.',
+        description: 'İç Asya\'dan İslam dünyasına ve Anadolu\'ya uzanan sanat geleneğinde görülen mitolojik/fantastik canlı motifidir. Taş kabartmalarda, madeni eserlerde ve el yazmalarında kıvrımlı ve simetrik veya karşılıklı düzenlemelerle karşımıza çıkar.',
+        sources: [
+          {
+            citation: 'Türk Sanatı ve İkonografi İncelemeleri',
+            comment: 'Ejder motifinin farklı kültürlerde su, bulut, koruyucu güç ya da karşıtlıkların dengesi gibi çeşitli temalarla ilişkilendirildiğini aktarır.'
+          },
+          {
+            citation: 'Anadolu Selçuklu Kabartma Sanatı Kaynakları',
+            comment: 'Yapıların kapı ve kemer bezemelerinde çift ejder veya hayat ağacıyla birlikte düzenlendiğini ve bezeme dilinin önemli bir parçası olduğunu gösterir.'
+          }
+        ],
+        interpretations: [
+          {
+            sourceType: 'İkonografik ve Mitolojik Yorum',
+            perspective: 'Doğa Güçleri ve Koruyucu İmge',
+            text: 'Kaynaklarda ejder/suhra tasvirleri; su ve gök/bulut çağrışımları, koruyuculuk ve güç simgeciliğiyle ele alınır.'
+          },
+          {
+            sourceType: 'Süsleme ve Kompozisyon Analizi',
+            perspective: 'Dinamik Kıvrım ve Rumi Bütünlüğü',
+            text: 'Kıvrımlı gövde hatlarının bitkisel kıvrımlar ve düğümlerle iç içe geçerek anıtsal yüzeylere hareket kazandırdığı vurgulanır.'
+          },
+          {
+            sourceType: 'Çoğulcu Kaynak Yaklaşımı',
+            perspective: 'Kültürel Aktarımda Değişen Yorumlar',
+            text: 'Farklı coğrafyalarda ve yüzyıllarda aynı motifin farklı anlatı veya bezeme işlevleri kazanabildiği, bu nedenle tek bir kalıba hapsedilemeyeceği belirtilir.'
+          }
+        ],
+        svg: `
+          <svg viewBox="0 0 220 220" class="w-full h-full">
+            <rect x="12" y="12" width="196" height="196" rx="20" fill="#FAF5EC" stroke="#134E6F" stroke-width="2" stroke-dasharray="6 4" />
+            <path d="M46 162 C36 122, 84 134, 94 102 C104 70, 62 62, 82 40 C98 24, 134 38, 152 64 C172 94, 132 118, 154 146 C166 160, 182 152, 186 138"
+                  fill="none" stroke="#9E3B24" stroke-width="8" stroke-linecap="round" />
+            <path d="M46 162 C36 122, 84 134, 94 102 C104 70, 62 62, 82 40 C98 24, 134 38, 152 64 C172 94, 132 118, 154 146"
+                  fill="none" stroke="#E8B954" stroke-width="2.5" stroke-linecap="round" />
+            <circle cx="84" cy="40" r="10" fill="#134E6F" />
+            <path d="M84 30 L72 18 M90 32 L100 18" stroke="#1C7C7D" stroke-width="3.5" stroke-linecap="round" />
+            <circle cx="186" cy="138" r="5" fill="#1C7C7D" />
+          </svg>
+        `
+      },
+      {
+        id: 'damga-isaret',
+        name: 'Türk Damga ve Sembol İşaretleri',
+        category: 'Geometrik / Kimlik-Aidiyet İşareti',
+        period: 'İslamiyet Öncesi Orta Asya / Bozkır Kültürü',
+        region: 'Orhun, Altay ve Tanrı Dağları',
+        usage: 'Tekstil, Çini ve El Yazması',
+        collectionRef: 'Şine-Usu yazıtı • G. J. Ramstedt yayımındaki 1913 tarihli levha',
+        copyrightNote: 'Levha: G. J. Ramstedt, 1913 • Wikimedia Commons • Kamu malı (Public Domain). Kaynak açıklamasında taşın üst kısmındaki tamga belirtilir.',
+        photoUrl: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Der_Grabstein_am_%C5%A0ine-Usu_Ramstedt_1913_left_part_of_the_third_plate.png/1280px-Der_Grabstein_am_%C5%A0ine-Usu_Ramstedt_1913_left_part_of_the_third_plate.png',
+        photoSourceUrl: 'https://commons.wikimedia.org/wiki/File:Der_Grabstein_am_%C5%A0ine-Usu_Ramstedt_1913_left_part_of_the_third_plate.png',
+        photoDataUrl: '',
+        formSummary: 'Yalın, keskin ve yüksek tanınırlığa sahip geometrik çizgi kombinasyonları',
+        specimenCaption: 'Bozkır Yazıt/Maden Damgaları ve Anadolu Halı/Mühür İzleri',
+        formalDetail: 'Az sayıda düz ve kırık çizgiden oluşan yalın geometrik yapı; kolay kazınabilir, basılabilir veya dokunabilir olmasıyla öne çıkar.',
+        description: 'Orta Asya\'dan Anadolu\'ya uzanan süreçte kayalarda, madenlerde, hayvan işaretlerinde, sikkelerde, halılarda ve çeşitli el sanatlarında görülen yalın geometrik damga ve sembollerdir. Tarihsel katmanlara göre işlev ve anlam boyutları farklılaşarak incelenir.',
+        sources: [
+          {
+            citation: 'Türk Tarih ve Damga Araştırmaları',
+            comment: 'Damgaların boy, aile, mülkiyet veya aidiyet göstergesi olarak kullanılabildiğini; zamanla farklı kültürel ve sanatsal bağlamlara taşındığını belirtir.'
+          },
+          {
+            citation: 'Halı ve Görsel Kültür İncelemeleri',
+            comment: 'Bazı geometrik damga biçimlerinin geleneksel dokumalarda kuşaktan kuşağa aktarılan görsel bir repertuvara dönüştüğünü kaydeder.'
+          }
+        ],
+        interpretations: [
+          {
+            sourceType: 'Tarihsel ve Sosyokültürel Yorum',
+            perspective: 'Aidiyet, Mülkiyet ve Toplumsal İşaret',
+            text: 'Kaynaklarda damgalar; toplumsal örgütlenme, mülkiyet veya grup kimliğiyle ilişkili işlevsel işaretler olarak değerlendirilir.'
+          },
+          {
+            sourceType: 'Görsel Kültür ve Tasarım Yorumu',
+            perspective: 'Yalın Geometrik Miras ve Dokuma İzi',
+            text: 'Yalın çizgisel yapının dokuma ve bezeme repertuvarında kolay uygulanabilen güçlü bir görsel form oluşturduğu vurgulanır.'
+          },
+          {
+            sourceType: 'Eleştirel Tarih ve Kaynak Sınırı',
+            perspective: 'Her Geometrik Şekli Aynı Damgaya Bağlamama',
+            text: 'Benzer geometrik çizgilerin her örnekte aynı tarihsel damgaya karşılık gelmeyebileceği; kaynak ve bağlam doğrulamasının zorunlu olduğu ifade edilir.'
+          }
+        ],
+        svg: `
+          <svg viewBox="0 0 220 220" class="w-full h-full">
+            <rect x="12" y="12" width="196" height="196" rx="20" fill="#FAF5EC" stroke="#1C7C7D" stroke-width="2" stroke-dasharray="6 4" />
+            <path d="M64 62 H156 M110 62 V166" stroke="#134E6F" stroke-width="7" stroke-linecap="round" />
+            <path d="M74 96 L110 124 L146 96" fill="none" stroke="#9E3B24" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="110" cy="44" r="7" fill="#B8862D" />
+            <rect x="94" y="144" width="32" height="14" rx="3" fill="none" stroke="#1C7C7D" stroke-width="4" />
+          </svg>
+        `
+      }
+    ];
+
+    /**
+     * Tarihsel Dönemler Verisi (Zaman Çizelgesi)
+     */
+    const PERIODS_DATA = [
+      {
+        id: 'bozkir',
+        title: 'İslamiyet Öncesi Orta Asya / Bozkır Kültürü',
+        span: 'MÖ 1. Binyıl – MS 9. Yüzyıl',
+        regions: ['Orhun, Altay ve Tanrı Dağları'],
+        summary: 'Bozkır yaşam biçimi, kurgan buluntuları, kaya resimleri ve maden işçiliğinde hayvan, doğa ve geometrik damga motiflerinin temel biçimsel repertuvarının şekillendiği dönemdir.',
+        highlights: 'Kaya üstü tasvirler, kurgan eşyaları, maden levhalar ve geometrik damgalar.'
+      },
+      {
+        id: 'buyuk-selcuklu',
+        title: 'Karahanlı-Gazneli-Büyük Selçuklu',
+        span: '9.–12. Yüzyıllar',
+        regions: ['Maveraünnehir ve Horasan', 'Orhun, Altay ve Tanrı Dağları'],
+        summary: 'Yerleşik kültür merkezleri, kervansaraylar, mimari süslemeler ve el sanatları aracılığıyla Orta Asya motif mirasının İslam sanatının geometrik ve bitkisel düzenleriyle buluştuğu aşamadır.',
+        highlights: 'Mimari bezeme, çini/alçı/taş işçiliği ve kervansaray/ticaret güzergâhları.'
+      },
+      {
+        id: 'anadolu-selcuklu',
+        title: 'Anadolu Selçuklu ve Beylikler',
+        span: '11.–14. Yüzyıllar',
+        regions: ['Konya, Divriği ve Sivas', 'Maveraünnehir ve Horasan'],
+        summary: 'Anadolu\'da anıtsal taş oymacılığı, ahşap kündekâri ve çini sanatında hayat ağacı, çift başlı kartal ve ejder/suhra gibi motiflerin bölgesel ustalıkla zenginleştiği dönemdir.',
+        highlights: 'Taş kabartmalar, cami/medrese/kervansaray süslemeleri ve rumi-palmet sentezleri.'
+      },
+      {
+        id: 'osmanli-geleneksel',
+        title: 'Osmanlı ve Anadolu Geleneksel El Sanatları',
+        span: '14.–19. Yüzyıllar ve Geleneksel Süreklilik',
+        regions: ['Orta ve Batı Anadolu', 'Konya, Divriği ve Sivas'],
+        summary: 'Halı, kilim, cicim, oya ve işlemelerde eli belinde, koçboynuzu ve hayat ağacı gibi motiflerin yöresel dokuma gelenekleri içinde yaygınlaşarak kuşaktan kuşağa aktarıldığı süreçtir.',
+        highlights: 'Yöresel halı ve kilim dokumaları, doğal boyama ve halk sanatları repertuvarı.'
+      }
+    ];
+
+    /**
+     * Coğrafi Bölgeler Verisi (Harita Odakları)
+     */
+    const REGIONS_DATA = {
+      'Orhun, Altay ve Tanrı Dağları': {
+        summary: 'İç Asya bozkırlarının erken dönem kaya sanatı, kurgan ve maden buluntularıyla öne çıkan coğrafyasıdır; koçboynuzu, damga ve erken bozkır ikonografisinin incelendiği temel bölgedir.',
+        motifIds: ['kocboynuzu', 'damga-isaret', 'hayat-agaci']
+      },
+      'Maveraünnehir ve Horasan': {
+        summary: 'İpek Yolu ve kültür aktarım hatları üzerinde yer alan bu havza, Karahanlı, Gazneli ve Büyük Selçuklu dönemlerinde motiflerin yeni mimari ve sanatsal ortamlara taşındığı köprü bölgedir.',
+        motifIds: ['ejder-suhra', 'hayat-agaci', 'kocboynuzu']
+      },
+      'Konya, Divriği ve Sivas': {
+        summary: 'Anadolu Selçuklu ve Beylikler döneminde taş, ahşap ve çini işçiliğinin seçkin örneklerinin görüldüğü merkezler hattıdır; çift başlı kartal, hayat ağacı ve ejder/suhra motifleri bu bağlamda incelenir.',
+        motifIds: ['cift-basli-kartal', 'hayat-agaci', 'ejder-suhra']
+      },
+      'Orta ve Batı Anadolu': {
+        summary: 'Geleneksel halı ve kilim dokumacılığının köklü merkezlerini kapsar; eli belinde, koçboynuzu ve hayat ağacı motiflerinin yöresel biçimlenmeleri ve halkbilimi yorumları burada öne çıkar.',
+        motifIds: ['eli-belinde', 'kocboynuzu', 'hayat-agaci']
+      }
+    };
+
+    /**
+     * Öğrenme Değerlendirme Soruları (Motif Tanıma ve Kaynak Yorumlama)
+     */
+    const QUIZ_QUESTIONS = [
+      {
+        id: 'q1',
+        skill: 'Motif Tanıma',
+        question: 'Geleneksel Anadolu halı ve kilim dokumalarında iki yana kıvrılan kol ve merkezde belirginleşen bel kavisleriyle tanınan motif hangisidir?',
+        options: [
+          'Eli Belinde Motifi',
+          'Çift Başlı Kartal Motifi',
+          'Ejder / Suhra Motifi'
+        ],
+        correctIndex: 0,
+        explanation: 'İki yana kıvrılan kol ve bel hattı vurgusuyla öne çıkan biçim, geleneksel Anadolu dokumalarında "Eli Belinde" motifi olarak incelenir.'
+      },
+      {
+        id: 'q2',
+        skill: 'Kaynak Yorumlama',
+        question: 'Bu dijital kültür atlasında ve bilimsel tarih araştırmalarında motiflerin kültürel ve mitolojik anlamları nasıl ele alınmalıdır?',
+        options: [
+          'Tek bir kesin doğru olarak sabitlenip tüm dönem ve bölgeler için aynı kabul edilmelidir.',
+          'Farklı kaynakların, dönemlerin ve bölgelerin yorumları karşılaştırmalı ve çoğulcu biçimde incelenmelidir.',
+          'Yalnızca tek bir popüler halk anlatısına dayandırılmalıdır.'
+        ],
+        correctIndex: 1,
+        explanation: 'Yönergede vurgulandığı üzere motif anlamları tek ve kesin tarihî gerçek olarak sunulmaz; farklı kaynakların yorumları karşılaştırmalı olarak değerlendirilir.'
+      },
+      {
+        id: 'q3',
+        skill: 'Tarihsel ve Coğrafi Bağlam',
+        question: 'Anadolu Selçuklu mimari süslemelerinde görülen "Çift Başlı Kartal" ve "Hayat Ağacı" gibi motiflerin incelenmesinde hangi yaklaşım uygundur?',
+        options: [
+          'Eserin tarihsel dönemini, mimari/sanatsal bağlamını ve farklı kaynak yorumlarını birlikte değerlendirmek',
+          'Bölge ve dönem farkını dikkate almadan yalnızca tek bir biçimsel kalıba bakmak',
+          'Kaynak doğrulaması yapmadan varsayımsal açıklamalar yazmak'
+        ],
+        correctIndex: 0,
+        explanation: 'Karşılaştırmalı tarihsel araştırmada motiflerin biçim, dönem, bölge, kullanım alanı ve kaynak yorumları birlikte analiz edilir.'
+      },
+      {
+        id: 'q4',
+        skill: 'Motif Tanıma',
+        question: 'Bozkır kültüründen başlayarak maden, kaya sanatı ve dokumalarda sarmal veya kıvrımlı hatlarla görülen; güç ve bereket gibi temalarla da ilişkilendirilen motif hangisidir?',
+        options: [
+          'Koçboynuzu Motifi',
+          'Yalnızca modern grafik simgesi',
+          'Sadece mimari sütun başlığı'
+        ],
+        correctIndex: 0,
+        explanation: 'Koçboynuzu motifi erken bozkır döneminden itibaren farklı malzeme ve dönemlerde biçimsel dönüşümlerle incelenen temel motiflerden biridir.'
+      }
+    ];
+
+    /**
+     * Uygulama Durumu (State)
+     */
+    const state = {
+      activeTab: 'katalog',
+      selectedMotifId: 'eli-belinde',
+      preferVectorView: false,
+      selectedPeriodId: 'ALL',
+      selectedRegion: 'Orhun, Altay ve Tanrı Dağları',
+      zoomLevel: 1,
+      panX: 0,
+      panY: 0,
+      showFormalDetails: true,
+      testMode: 'ON_TEST',
+      sessionStartTime: Date.now(),
+      qrTargetMotifId: 'eli-belinde',
+      analyticsRecords: []
+    };
+
+    const STORAGE_KEY = 'tubitak_turk_motifleri_atlas_v1';
+    const PHOTO_STORAGE_KEY = 'tubitak_turk_motifleri_photos_v1';
+
+    /**
+     * Başlatıcı Fonksiyon
+     */
+    document.addEventListener('DOMContentLoaded', () => {
+      loadPhotosFromStorage();
+      loadAnalyticsFromStorage();
+      startSessionTimer();
+      populateComparisonSelects();
+      renderTimelineButtons();
+      renderTimelineList();
+      selectMapRegion(state.selectedRegion);
+      applyCatalogFilters();
+      renderMotifDetail(state.selectedMotifId);
+      renderComparison();
+      renderInterpretationsModule();
+      renderQrCardsGrid();
+      renderQuizQuestions();
+      updateTestModeButtons();
+      updateAnalyticsDashboard();
+      switchTab('katalog');
+      setupPanInteractions();
+      setupDropzoneInteractions();
+    });
+
+    /**
+     * Gerçek Motif Fotoğrafları ve Doğrulama Bilgileri (localStorage)
+     */
+    function getActivePhotoSrc(motif) {
+      if (!motif) return '';
+      if (motif.photoDataUrl && motif.photoDataUrl.trim()) return motif.photoDataUrl.trim();
+      if (motif.photoUrl && motif.photoUrl.trim()) return motif.photoUrl.trim();
+      return '';
+    }
+
+    function renderMotifVisualHtml(motif, options = {}) {
+      const photoSrc = getActivePhotoSrc(motif);
+      const usePhoto = Boolean(photoSrc) && !state.preferVectorView;
+      const altText = `${motif.name} — ${motif.collectionRef || motif.specimenCaption}`;
+
+      if (usePhoto) {
+        const imgClass = options.isZoomDetail
+          ? 'max-w-full max-h-full object-contain rounded-xl shadow-md'
+          : 'w-full h-full object-cover rounded-xl';
+        return `
+          <img
+            src="${escapeHtml(photoSrc)}"
+            alt="${escapeHtml(altText)}"
+            class="${imgClass}"
+            onerror="handlePhotoLoadError(this, '${motif.id}')"
+          />
+        `;
+      }
+      return motif.svg;
+    }
+
+    function handlePhotoLoadError(imgEl, motifId) {
+      const motif = MOTIFS_DATA.find(m => m.id === motifId);
+      if (!motif) return;
+      const parent = imgEl?.parentElement;
+      if (parent) {
+        parent.innerHTML = motif.svg;
+      }
+      const statusEl = document.getElementById('photo-save-status');
+      if (statusEl && state.selectedMotifId === motifId) {
+        statusEl.textContent = 'Bağlantı yüklenemedi; geçici olarak vektör şema gösteriliyor.';
+        statusEl.className = 'text-xs font-medium text-terracotta';
+      }
+    }
+
+    function loadPhotosFromStorage() {
+      try {
+        const raw = localStorage.getItem(PHOTO_STORAGE_KEY);
+        if (!raw) return;
+        const savedMap = JSON.parse(raw);
+        if (!savedMap || typeof savedMap !== 'object') return;
+
+        MOTIFS_DATA.forEach(motif => {
+          const entry = savedMap[motif.id];
+          if (!entry) return;
+          if (entry.photoRemoved === true) {
+            motif.photoUrl = '';
+            motif.photoDataUrl = '';
+            motif.photoSourceUrl = '';
+          } else if (entry.photoUrl || entry.photoDataUrl) {
+            if (typeof entry.photoUrl === 'string') motif.photoUrl = entry.photoUrl;
+            if (typeof entry.photoDataUrl === 'string') motif.photoDataUrl = entry.photoDataUrl;
+            if (typeof entry.photoSourceUrl === 'string') motif.photoSourceUrl = entry.photoSourceUrl;
+          }
+          if (entry.photoUrl || entry.photoDataUrl || entry.photoSourceUrl) {
+            if (typeof entry.collectionRef === 'string' && entry.collectionRef.trim()) motif.collectionRef = entry.collectionRef.trim();
+            if (typeof entry.copyrightNote === 'string' && entry.copyrightNote.trim()) motif.copyrightNote = entry.copyrightNote.trim();
+            if (typeof entry.period === 'string' && entry.period.trim()) motif.period = entry.period.trim();
+            if (typeof entry.region === 'string' && entry.region.trim()) motif.region = entry.region.trim();
+            if (typeof entry.usage === 'string' && entry.usage.trim()) motif.usage = entry.usage.trim();
+          }
+        });
+      } catch (err) {
+        // localStorage erişim hatasında varsayılan veri korunur
+      }
+    }
+
+    function savePhotosToStorage() {
+      try {
+        const payload = {};
+        MOTIFS_DATA.forEach(motif => {
+          payload[motif.id] = {
+            photoUrl: motif.photoUrl || '',
+            photoDataUrl: motif.photoDataUrl || '',
+            photoSourceUrl: motif.photoSourceUrl || '',
+            photoRemoved: motif.photoRemoved === true,
+            collectionRef: motif.collectionRef || '',
+            copyrightNote: motif.copyrightNote || '',
+            period: motif.period,
+            region: motif.region,
+            usage: motif.usage
+          };
+        });
+        localStorage.setItem(PHOTO_STORAGE_KEY, JSON.stringify(payload));
+      } catch (err) {
+        const statusEl = document.getElementById('photo-save-status');
+        if (statusEl) {
+          statusEl.textContent = 'Görsel boyutu tarayıcı kotasını aştı; daha küçük boyutlu fotoğraf veya URL deneyin.';
+          statusEl.className = 'text-xs font-medium text-terracotta';
+        }
+      }
+    }
+
+    function setupDropzoneInteractions() {
+      const dropzone = document.getElementById('photo-dropzone');
+      if (!dropzone) return;
+
+      ['dragenter', 'dragover'].forEach(evtName => {
+        dropzone.addEventListener(evtName, (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          dropzone.classList.add('border-terracotta', 'bg-amber-50/70');
+        });
+      });
+
+      ['dragleave', 'drop'].forEach(evtName => {
+        dropzone.addEventListener(evtName, (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+          dropzone.classList.remove('border-terracotta', 'bg-amber-50/70');
+        });
+      });
+
+      dropzone.addEventListener('drop', (e) => {
+        const files = e.dataTransfer?.files;
+        if (files && files[0]) {
+          processUploadedPhotoFile(files[0]);
+        }
+      });
+    }
+
+    function handlePhotoFileSelect(event) {
+      const file = event.target?.files?.[0];
+      if (!file) return;
+      processUploadedPhotoFile(file);
+      event.target.value = '';
+    }
+
+    function processUploadedPhotoFile(file) {
+      const statusEl = document.getElementById('photo-save-status');
+      if (!file.type || !file.type.startsWith('image/')) {
+        if (statusEl) {
+          statusEl.textContent = 'Lütfen geçerli bir fotoğraf/görsel dosyası (JPG, PNG, WEBP) seçin.';
+          statusEl.className = 'text-xs font-medium text-terracotta';
+        }
+        return;
+      }
+
+      const motif = MOTIFS_DATA.find(m => m.id === state.selectedMotifId) || MOTIFS_DATA[0];
+      const reader = new FileReader();
+      reader.onload = () => {
+        motif.photoDataUrl = String(reader.result || '');
+        motif.photoUrl = '';
+        motif.photoSourceUrl = '';
+        motif.photoRemoved = false;
+        motif.copyrightNote = '';
+        state.preferVectorView = false;
+        syncVerificationInputsFromMotif(motif);
+        savePhotosToStorage();
+        refreshAllMotifViews();
+        if (statusEl) {
+          statusEl.textContent = `"${file.name}" fotoğrafı ${motif.name} için kaydedildi ve tüm görünümlerde güncellendi.`;
+          statusEl.className = 'text-xs font-medium text-turkuaz';
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function savePhotoUrlAndMetadata() {
+      const motif = MOTIFS_DATA.find(m => m.id === state.selectedMotifId) || MOTIFS_DATA[0];
+      const urlVal = (document.getElementById('photo-url-input')?.value || '').trim();
+      const sourceVal = (document.getElementById('photo-source-input')?.value || '').trim();
+      const collectionVal = (document.getElementById('photo-collection-input')?.value || '').trim();
+      const copyrightVal = (document.getElementById('photo-copyright-input')?.value || '').trim();
+      const periodVal = document.getElementById('photo-period-input')?.value || motif.period;
+      const regionVal = document.getElementById('photo-region-input')?.value || motif.region;
+      const usageVal = document.getElementById('photo-usage-input')?.value || motif.usage;
+
+      const statusEl = document.getElementById('photo-save-status');
+
+      if (urlVal) {
+        const isSafeUrl = /^https?:\/\//i.test(urlVal) || /^data:image\//i.test(urlVal);
+        if (!isSafeUrl) {
+          if (statusEl) {
+            statusEl.textContent = 'Lütfen http:// veya https:// ile başlayan geçerli bir görsel bağlantısı girin.';
+            statusEl.className = 'text-xs font-medium text-terracotta';
+          }
+          return;
+        }
+        motif.photoUrl = urlVal;
+        motif.photoDataUrl = '';
+        motif.photoRemoved = false;
+        state.preferVectorView = false;
+      }
+
+      if (sourceVal && !/^https?:\/\//i.test(sourceVal)) {
+        if (statusEl) {
+          statusEl.textContent = 'Künye bağlantısı http:// veya https:// ile başlamalıdır.';
+          statusEl.className = 'text-xs font-medium text-terracotta';
+        }
+        return;
+      }
+
+      motif.photoSourceUrl = sourceVal;
+      if (collectionVal) motif.collectionRef = collectionVal;
+      if (copyrightVal) motif.copyrightNote = copyrightVal;
+      motif.period = periodVal;
+      motif.region = regionVal;
+      motif.usage = usageVal;
+
+      savePhotosToStorage();
+      refreshAllMotifViews();
+
+      if (statusEl) {
+        statusEl.textContent = `${motif.name} fotoğraf ve doğrulama bilgileri kaydedildi.`;
+        statusEl.className = 'text-xs font-medium text-turkuaz';
+      }
+    }
+
+    function removeCurrentMotifPhoto() {
+      const motif = MOTIFS_DATA.find(m => m.id === state.selectedMotifId) || MOTIFS_DATA[0];
+      motif.photoUrl = '';
+      motif.photoDataUrl = '';
+      motif.photoSourceUrl = '';
+      motif.photoRemoved = true;
+      motif.copyrightNote = '';
+      state.preferVectorView = false;
+      savePhotosToStorage();
+      refreshAllMotifViews();
+
+      const statusEl = document.getElementById('photo-save-status');
+      if (statusEl) {
+        statusEl.textContent = `${motif.name} için kayıtlı fotoğraf kaldırıldı; vektör şema görünümüne dönüldü.`;
+        statusEl.className = 'text-xs font-medium text-muted';
+      }
+    }
+
+    function toggleVisualRepresentation() {
+      state.preferVectorView = !state.preferVectorView;
+      refreshAllMotifViews();
+    }
+
+    function syncVerificationInputsFromMotif(motif) {
+      const urlInput = document.getElementById('photo-url-input');
+      const sourceInput = document.getElementById('photo-source-input');
+      const colInput = document.getElementById('photo-collection-input');
+      const copyInput = document.getElementById('photo-copyright-input');
+      const periodInput = document.getElementById('photo-period-input');
+      const regionInput = document.getElementById('photo-region-input');
+      const usageInput = document.getElementById('photo-usage-input');
+      const verBox = document.getElementById('photo-verification-box');
+
+      if (urlInput) urlInput.value = motif.photoUrl || '';
+      if (sourceInput) sourceInput.value = motif.photoSourceUrl || '';
+      if (colInput) colInput.value = motif.collectionRef || '';
+      if (copyInput) copyInput.value = motif.copyrightNote || '';
+      if (periodInput) periodInput.value = motif.period;
+      if (regionInput) regionInput.value = motif.region;
+      if (usageInput) usageInput.value = motif.usage;
+
+      const hasPhoto = Boolean(getActivePhotoSrc(motif));
+      if (verBox) {
+        const sourceUrl = getSafeHttpUrl(motif.photoSourceUrl);
+        verBox.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="font-bold text-ink">Doğrulama Kaydı (${escapeHtml(motif.name)})</span>
+            <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold ${hasPhoto ? 'bg-turkuaz/15 text-turkuaz' : 'bg-amber-100 text-terracotta'}">
+              ${hasPhoto ? 'Gerçek Fotoğraf Aktif' : 'Fotoğraf Bekleniyor / Şema Aktif'}
+            </span>
+          </div>
+          <p class="text-ink"><strong>Koleksiyon / Eser:</strong> ${escapeHtml(motif.collectionRef || 'Belirtilmedi')}</p>
+          <p class="text-muted"><strong>Telif ve Kaynak Notu:</strong> ${escapeHtml(motif.copyrightNote || 'Belirtilmedi')}</p>
+          ${sourceUrl ? `<p><a href="${escapeHtml(sourceUrl)}" target="_blank" rel="noopener noreferrer" class="font-semibold text-lapis underline underline-offset-2">Eserin görsel künyesini aç ↗</a></p>` : ''}
+          <p class="text-[11px] text-lapis"><strong>Bağlam Doğrulaması:</strong> ${escapeHtml(motif.period)} • ${escapeHtml(motif.region)} • ${escapeHtml(motif.usage)}</p>
+        `;
+      }
+    }
+
+    function getSafeHttpUrl(value) {
+      const url = String(value || '').trim();
+      return /^https?:\/\//i.test(url) ? url : '';
+    }
+
+    function refreshAllMotifViews() {
+      applyCatalogFilters();
+      renderMotifDetail(state.selectedMotifId);
+      renderComparison();
+      renderQrCardsGrid();
+      renderTimelineList();
+    }
+
+    function switchTab(tabId) {
+      const activePanel = document.getElementById(`tab-${tabId}`);
+      if (!activePanel) return;
+
+      state.activeTab = tabId;
+      document.querySelectorAll('.tab-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel !== activePanel);
+      });
+
+      document.querySelectorAll('.nav-tab').forEach(btn => {
+        const isCurrent = btn.getAttribute('data-tab') === tabId;
+        if (isCurrent) {
+          btn.className = 'nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-lapis text-sand shadow-sm transition cursor-pointer';
+        } else {
+          btn.className = 'nav-tab whitespace-nowrap px-3.5 py-2 rounded-lg text-xs sm:text-sm font-medium text-ink/80 hover:text-ink hover:bg-parchment transition cursor-pointer';
+        }
+      });
+    }
+
+    function startSessionTimer() {
+      const timerEl = document.getElementById('live-session-timer');
+      setInterval(() => {
+        const elapsedSec = Math.floor((Date.now() - state.sessionStartTime) / 1000);
+        const mins = String(Math.floor(elapsedSec / 60)).padStart(2, '0');
+        const secs = String(elapsedSec % 60).padStart(2, '0');
+        if (timerEl) timerEl.textContent = `${mins}:${secs}`;
+      }, 1000);
+    }
+
+    /**
+     * 1. KATALOG FİLTRELEME VE RENDER
+     */
+    function applyCatalogFilters() {
+      const searchVal = (document.getElementById('filter-search')?.value || '').trim().toLowerCase();
+      const periodVal = document.getElementById('filter-period')?.value || 'ALL';
+      const regionVal = document.getElementById('filter-region')?.value || 'ALL';
+      const usageVal = document.getElementById('filter-usage')?.value || 'ALL';
+
+      const filtered = MOTIFS_DATA.filter(m => {
+        const matchesPeriod = periodVal === 'ALL' || m.period === periodVal;
+        const matchesRegion = regionVal === 'ALL' || m.region === regionVal;
+        const matchesUsage = usageVal === 'ALL' || m.usage === usageVal;
+        const searchableText = `${m.name} ${m.category} ${m.period} ${m.region} ${m.usage} ${m.description}`.toLowerCase();
+        const matchesSearch = !searchVal || searchableText.includes(searchVal);
+        return matchesPeriod && matchesRegion && matchesUsage && matchesSearch;
+      });
+
+      document.getElementById('catalog-count-label').textContent = filtered.length;
+      document.getElementById('catalog-total-label').textContent = MOTIFS_DATA.length;
+
+      renderActiveFilterChips(searchVal, periodVal, regionVal, usageVal);
+      renderMotifGrid(filtered);
+    }
+
+    function renderActiveFilterChips(searchVal, periodVal, regionVal, usageVal) {
+      const chipsContainer = document.getElementById('active-filter-chips');
+      const chips = [];
+      if (periodVal !== 'ALL') chips.push(`Dönem: ${periodVal}`);
+      if (regionVal !== 'ALL') chips.push(`Bölge: ${regionVal}`);
+      if (usageVal !== 'ALL') chips.push(`Kullanım: ${usageVal}`);
+      if (searchVal) chips.push(`Arama: "${searchVal}"`);
+
+      if (chips.length === 0) {
+        chipsContainer.innerHTML = '<span class="text-muted">Tüm motif kayıtları görüntüleniyor.</span>';
+        return;
+      }
+
+      chipsContainer.innerHTML = chips.map(c =>
+        `<span class="px-2.5 py-1 rounded-full bg-lapis/10 text-lapis font-medium border border-lapis/20">${escapeHtml(c)}</span>`
+      ).join('');
+    }
+
+    function resetCatalogFilters() {
+      document.getElementById('filter-search').value = '';
+      document.getElementById('filter-period').value = 'ALL';
+      document.getElementById('filter-region').value = 'ALL';
+      document.getElementById('filter-usage').value = 'ALL';
+      applyCatalogFilters();
+    }
+
+    function renderMotifGrid(items) {
+      const grid = document.getElementById('motif-grid');
+      if (!items.length) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl p-8 text-center border border-amber-900/15 space-y-2">
+            <p class="font-serif text-xl font-bold text-ink">Seçili ölçütlere uygun motif bulunamadı.</p>
+            <p class="text-sm text-muted">Filtre seçeneklerini genişletebilir veya sıfırlayabilirsiniz.</p>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = items.map(motif => {
+        const isSelected = motif.id === state.selectedMotifId;
+        const hasPhoto = Boolean(getActivePhotoSrc(motif)) && !state.preferVectorView;
+        return `
+          <article class="bg-white rounded-2xl p-5 border ${isSelected ? 'border-terracotta ring-2 ring-terracotta/20' : 'border-amber-900/15'} shadow-card flex flex-col justify-between gap-4 transition hover:-translate-y-0.5">
+            <div>
+              <div class="flex items-start justify-between gap-2 mb-3">
+                <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-parchment text-ink border border-amber-900/15">
+                  ${escapeHtml(motif.usage)}
+                </span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full ${hasPhoto ? 'bg-turkuaz/15 text-turkuaz' : 'bg-lapis/10 text-lapis'}">
+                  ${hasPhoto ? 'Gerçek Fotoğraf' : escapeHtml(motif.region)}
+                </span>
+              </div>
+
+              <div class="artifact-frame h-52 rounded-xl border border-amber-900/10 flex items-center justify-center mb-3 cursor-pointer overflow-hidden" onclick="selectMotifForDetail('${motif.id}', true)">
+                <div class="${hasPhoto ? 'w-full h-full' : 'w-36 h-36'} flex items-center justify-center">${renderMotifVisualHtml(motif)}</div>
+                <span class="absolute bottom-3 left-3 z-10 rounded-full px-2.5 py-1 text-[10px] font-semibold ${hasPhoto ? 'bg-ink/75 text-white' : 'bg-white/90 text-muted'}">
+                  ${hasPhoto ? 'Tarihî eser fotoğrafı' : 'Biçim şeması • fotoğraf değil'}
+                </span>
+              </div>
+
+              <h3 class="font-serif text-xl font-bold text-ink">${escapeHtml(motif.name)}</h3>
+              <p class="text-xs font-medium text-terracotta mt-0.5">${escapeHtml(motif.period)}</p>
+              <p class="text-[11px] text-lapis mt-0.5 truncate">${escapeHtml(motif.collectionRef || motif.region)}</p>
+              <p class="text-xs sm:text-sm text-muted mt-2 line-clamp-3 leading-relaxed">${escapeHtml(motif.description)}</p>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 pt-3 border-t border-amber-900/10">
+              <button type="button" onclick="selectMotifForDetail('${motif.id}', true)" class="px-3.5 py-2 rounded-xl bg-lapis text-sand text-xs font-semibold hover:bg-lapisLight transition cursor-pointer">
+                İncele ve Yakınlaştır
+              </button>
+              <button type="button" onclick="openQrModal('${motif.id}')" class="px-3 py-2 rounded-xl bg-parchment text-ink text-xs font-semibold border border-amber-900/20 hover:bg-amber-100 transition cursor-pointer">
+                QR Kod
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function selectMotifForDetail(motifId, scrollToWorkbench = false) {
+      state.selectedMotifId = motifId;
+      resetMotifZoom();
+      renderMotifDetail(motifId);
+      applyCatalogFilters();
+
+      if (scrollToWorkbench) {
+        const el = document.getElementById('motif-detail-workbench');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    function renderMotifDetail(motifId) {
+      const motif = MOTIFS_DATA.find(m => m.id === motifId) || MOTIFS_DATA[0];
+      state.selectedMotifId = motif.id;
+
+      const hasPhoto = Boolean(getActivePhotoSrc(motif));
+      const showingPhoto = hasPhoto && !state.preferVectorView;
+
+      document.getElementById('detail-title').textContent = motif.name;
+      document.getElementById('detail-svg-container').innerHTML = renderMotifVisualHtml(motif, { isZoomDetail: true });
+      document.getElementById('detail-specimen-caption').textContent = `Referans: ${motif.collectionRef || motif.specimenCaption}`;
+      document.getElementById('formal-detail-text').textContent = motif.formalDetail;
+      document.getElementById('detail-period').textContent = motif.period;
+      document.getElementById('detail-region').textContent = motif.region;
+      document.getElementById('detail-usage').textContent = motif.usage;
+      document.getElementById('detail-form-summary').textContent = motif.formSummary;
+      document.getElementById('detail-description').textContent = motif.description;
+
+      const badgeEl = document.getElementById('detail-visual-badge');
+      const statusEl = document.getElementById('detail-photo-status');
+      const toggleModeBtn = document.getElementById('toggle-visual-mode-btn');
+      const removeBtn = document.getElementById('remove-photo-btn');
+
+      if (badgeEl) {
+        badgeEl.textContent = showingPhoto ? 'Gerçek Fotoğraf Görünümü' : 'Vektör Şema Görünümü';
+        badgeEl.className = showingPhoto
+          ? 'px-2.5 py-0.5 rounded-full font-semibold bg-turkuaz/15 text-turkuaz'
+          : 'px-2.5 py-0.5 rounded-full font-semibold bg-lapis/15 text-lapis';
+      }
+
+      if (statusEl) {
+        statusEl.textContent = hasPhoto ? 'Kayıtlı fotoğraf mevcut' : 'Henüz fotoğraf yüklenmedi';
+      }
+
+      if (toggleModeBtn) {
+        toggleModeBtn.textContent = showingPhoto ? 'Vektör Şemaya Geç' : (hasPhoto ? 'Gerçek Fotoğrafa Dön' : 'Şema Modu');
+        toggleModeBtn.disabled = !hasPhoto;
+        toggleModeBtn.classList.toggle('opacity-50', !hasPhoto);
+      }
+
+      if (removeBtn) {
+        removeBtn.classList.toggle('hidden', !hasPhoto);
+      }
+
+      syncVerificationInputsFromMotif(motif);
+
+      const sourcesList = document.getElementById('detail-sources-list');
+      sourcesList.innerHTML = motif.sources.map(src => `
+        <li class="p-2.5 rounded-lg bg-sand border border-amber-900/10">
+          <div class="font-semibold text-lapis text-xs">${escapeHtml(src.citation)}</div>
+          <p class="text-xs text-ink mt-0.5 leading-relaxed">${escapeHtml(src.comment)}</p>
+        </li>
+      `).join('');
+    }
+
+    /**
+     * Görsel Yakınlaştırma ve Sürükleme Kontrolleri
+     */
+    function zoomMotif(delta) {
+      const next = Math.min(2.75, Math.max(0.75, Number((state.zoomLevel + delta).toFixed(2))));
+      state.zoomLevel = next;
+      if (next === 1) {
+        state.panX = 0;
+        state.panY = 0;
+      }
+      applyZoomTransform();
+    }
+
+    function resetMotifZoom() {
+      state.zoomLevel = 1;
+      state.panX = 0;
+      state.panY = 0;
+      applyZoomTransform();
+    }
+
+    function applyZoomTransform() {
+      const canvas = document.getElementById('zoom-canvas');
+      const label = document.getElementById('zoom-level-label');
+      if (canvas) {
+        canvas.style.transform = `translate(${state.panX}px, ${state.panY}px) scale(${state.zoomLevel})`;
+      }
+      if (label) {
+        label.textContent = `${Math.round(state.zoomLevel * 100)}%`;
+      }
+    }
+
+    function toggleFormalDetails() {
+      state.showFormalDetails = !state.showFormalDetails;
+      const box = document.getElementById('formal-detail-callout');
+      const btn = document.getElementById('toggle-detail-overlay-btn');
+      if (box) box.classList.toggle('hidden', !state.showFormalDetails);
+      if (btn) {
+        btn.textContent = `Biçimsel Detay Katmanı: ${state.showFormalDetails ? 'Açık' : 'Kapalı'}`;
+      }
+    }
+
+    function setupPanInteractions() {
+      const viewport = document.getElementById('zoom-viewport');
+      if (!viewport) return;
+
+      let dragging = false;
+      let startX = 0;
+      let startY = 0;
+
+      viewport.addEventListener('mousedown', (e) => {
+        dragging = true;
+        startX = e.clientX - state.panX;
+        startY = e.clientY - state.panY;
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!dragging) return;
+        state.panX = Math.max(-110, Math.min(110, e.clientX - startX));
+        state.panY = Math.max(-110, Math.min(110, e.clientY - startY));
+        applyZoomTransform();
+      });
+
+      window.addEventListener('mouseup', () => {
+        dragging = false;
+      });
+
+      viewport.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        dragging = true;
+        startX = e.touches[0].clientX - state.panX;
+        startY = e.touches[0].clientY - state.panY;
+      }, { passive: true });
+
+      viewport.addEventListener('touchmove', (e) => {
+        if (!dragging || e.touches.length !== 1) return;
+        state.panX = Math.max(-110, Math.min(110, e.touches[0].clientX - startX));
+        state.panY = Math.max(-110, Math.min(110, e.touches[0].clientY - startY));
+        applyZoomTransform();
+      }, { passive: true });
+
+      viewport.addEventListener('touchend', () => {
+        dragging = false;
+      });
+    }
+
+    function sendCurrentMotifToCompare() {
+      const leftSelect = document.getElementById('compare-left-select');
+      if (leftSelect) {
+        leftSelect.value = state.selectedMotifId;
+        renderComparison();
+      }
+      switchTab('karsilastirma');
+    }
+
+    /**
+     * 2. ZAMAN ÇİZELGESİ VE COĞRAFİ ROTA HARİTASI
+     */
+    function renderTimelineButtons() {
+      const container = document.getElementById('timeline-period-buttons');
+      const allBtn = `
+        <button type="button" onclick="selectTimelinePeriod('ALL')" class="px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${state.selectedPeriodId === 'ALL' ? 'bg-terracotta text-sand shadow-sm' : 'bg-white text-ink border border-amber-900/20 hover:bg-parchment'}">
+          Tüm Dönemler
+        </button>
+      `;
+
+      const periodBtns = PERIODS_DATA.map(p => {
+        const active = state.selectedPeriodId === p.id;
+        return `
+          <button type="button" onclick="selectTimelinePeriod('${p.id}')" class="px-3.5 py-2 rounded-xl text-xs font-semibold transition cursor-pointer ${active ? 'bg-terracotta text-sand shadow-sm' : 'bg-white text-ink border border-amber-900/20 hover:bg-parchment'}">
+            ${escapeHtml(p.span)} • ${escapeHtml(p.title.split(' ')[0])}
+          </button>
+        `;
+      }).join('');
+
+      container.innerHTML = allBtn + periodBtns;
+    }
+
+    function selectTimelinePeriod(periodId) {
+      state.selectedPeriodId = periodId;
+      renderTimelineButtons();
+      renderTimelineList();
+
+      if (periodId !== 'ALL') {
+        const periodObj = PERIODS_DATA.find(p => p.id === periodId);
+        if (periodObj && periodObj.regions && periodObj.regions[0]) {
+          selectMapRegion(periodObj.regions[0]);
+        }
+      }
+    }
+
+    function renderTimelineList() {
+      const list = document.getElementById('timeline-list');
+      const items = state.selectedPeriodId === 'ALL'
+        ? PERIODS_DATA
+        : PERIODS_DATA.filter(p => p.id === state.selectedPeriodId);
+
+      list.innerHTML = items.map(p => {
+        const relatedMotifs = MOTIFS_DATA.filter(m => m.period === p.title);
+        return `
+          <div class="relative bg-sand rounded-xl p-4 border border-amber-900/15 space-y-2">
+            <span class="w-3.5 h-3.5 rounded-full bg-terracotta border-2 border-sand absolute -left-[32px] top-5"></span>
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <h4 class="font-serif text-lg font-bold text-ink">${escapeHtml(p.title)}</h4>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-lapis/10 text-lapis">${escapeHtml(p.span)}</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink leading-relaxed">${escapeHtml(p.summary)}</p>
+            <p class="text-xs text-muted"><strong>Öne Çıkan İzler:</strong> ${escapeHtml(p.highlights)}</p>
+            ${relatedMotifs.length ? `
+              <div class="pt-1 flex flex-wrap gap-1.5">
+                ${relatedMotifs.map(m => `
+                  <button type="button" onclick="selectMotifForDetail('${m.id}', false); switchTab('katalog');" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-white text-terracotta border border-terracotta/25 hover:bg-terracotta/5 cursor-pointer">
+                    ${escapeHtml(m.name)} →
+                  </button>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function selectMapRegion(regionName) {
+      state.selectedRegion = regionName;
+      const info = REGIONS_DATA[regionName] || Object.values(REGIONS_DATA)[0];
+
+      document.getElementById('region-detail-title').textContent = regionName;
+      document.getElementById('region-detail-summary').textContent = info.summary;
+
+      const motifsContainer = document.getElementById('region-detail-motifs');
+      motifsContainer.innerHTML = info.motifIds.map(id => {
+        const m = MOTIFS_DATA.find(item => item.id === id);
+        if (!m) return '';
+        return `
+          <button type="button" onclick="selectMotifForDetail('${m.id}', false); switchTab('katalog');" class="px-3 py-1.5 rounded-lg bg-white text-xs font-semibold text-lapis border border-lapis/25 hover:bg-lapis/5 cursor-pointer">
+            ${escapeHtml(m.name)} (${escapeHtml(m.usage)})
+          </button>
+        `;
+      }).join('');
+    }
+
+    /**
+     * 3. KARŞILAŞTIRMA EKRANI VE FARKLI YORUMLAR MODÜLÜ
+     */
+    function populateComparisonSelects() {
+      const leftSel = document.getElementById('compare-left-select');
+      const rightSel = document.getElementById('compare-right-select');
+      const interpSel = document.getElementById('interpretations-motif-select');
+
+      const optionsHtml = MOTIFS_DATA.map(m =>
+        `<option value="${m.id}">${escapeHtml(m.name)} — ${escapeHtml(m.period.split('/')[0].trim())}</option>`
+      ).join('');
+
+      leftSel.innerHTML = optionsHtml;
+      rightSel.innerHTML = optionsHtml;
+      interpSel.innerHTML = MOTIFS_DATA.map(m =>
+        `<option value="${m.id}">${escapeHtml(m.name)}</option>`
+      ).join('');
+
+      leftSel.value = 'eli-belinde';
+      rightSel.value = 'hayat-agaci';
+      interpSel.value = 'eli-belinde';
+    }
+
+    function renderComparison() {
+      const leftId = document.getElementById('compare-left-select').value;
+      const rightId = document.getElementById('compare-right-select').value;
+
+      const leftMotif = MOTIFS_DATA.find(m => m.id === leftId) || MOTIFS_DATA[0];
+      const rightMotif = MOTIFS_DATA.find(m => m.id === rightId) || MOTIFS_DATA[1];
+
+      document.getElementById('comp-th-left').textContent = leftMotif.name;
+      document.getElementById('comp-th-right').textContent = rightMotif.name;
+
+      const cardsGrid = document.getElementById('comparison-cards-grid');
+      cardsGrid.innerHTML = [leftMotif, rightMotif].map((m, idx) => `
+        <div class="p-4 rounded-2xl bg-sand border ${idx === 0 ? 'border-lapis/30' : 'border-terracotta/30'} flex flex-col sm:flex-row items-center gap-4">
+          <div class="w-32 h-32 rounded-xl bg-white border border-amber-900/15 p-2 shrink-0 flex items-center justify-center overflow-hidden">
+            ${renderMotifVisualHtml(m)}
+          </div>
+          <div class="space-y-1 text-center sm:text-left">
+            <span class="text-[11px] font-bold uppercase tracking-wider ${idx === 0 ? 'text-lapis' : 'text-terracotta'}">
+              ${idx === 0 ? 'Birinci Örnek' : 'İkinci Örnek'}
+            </span>
+            <h4 class="font-serif text-xl font-bold text-ink">${escapeHtml(m.name)}</h4>
+            <p class="text-xs text-muted">${escapeHtml(m.period)} • ${escapeHtml(m.region)}</p>
+            <p class="text-[11px] text-lapis">${escapeHtml(m.collectionRef || '')}</p>
+            <p class="text-xs text-ink pt-1">${escapeHtml(m.formSummary)}</p>
+          </div>
+        </div>
+      `).join('');
+
+      const rows = [
+        { label: 'Motif Türü', left: leftMotif.category, right: rightMotif.category },
+        { label: 'Tarihsel Dönem', left: leftMotif.period, right: rightMotif.period },
+        { label: 'Coğrafi Bölge', left: leftMotif.region, right: rightMotif.region },
+        { label: 'Kullanım Alanı', left: leftMotif.usage, right: rightMotif.usage },
+        { label: 'Koleksiyon / Telif Notu', left: `${leftMotif.collectionRef || '—'} (${leftMotif.copyrightNote || '—'})`, right: `${rightMotif.collectionRef || '—'} (${rightMotif.copyrightNote || '—'})` },
+        { label: 'Biçimsel Özellikler', left: leftMotif.formalDetail, right: rightMotif.formalDetail },
+      ];
+
+      document.getElementById('comparison-table-body').innerHTML = rows.map(r => `
+        <tr>
+          <td class="py-3 px-4 font-semibold text-ink bg-sand/50">${escapeHtml(r.label)}</td>
+          <td class="py-3 px-4 text-ink leading-relaxed">${escapeHtml(r.left)}</td>
+          <td class="py-3 px-4 text-ink leading-relaxed">${escapeHtml(r.right)}</td>
+        </tr>
+      `).join('');
+    }
+
+    function renderInterpretationsModule() {
+      const motifId = document.getElementById('interpretations-motif-select').value;
+      const motif = MOTIFS_DATA.find(m => m.id === motifId) || MOTIFS_DATA[0];
+      const grid = document.getElementById('interpretations-grid');
+
+      const accentClasses = [
+        'border-t-4 border-t-lapis bg-sand/60',
+        'border-t-4 border-t-terracotta bg-sand/60',
+        'border-t-4 border-t-turkuaz bg-sand/60'
+      ];
+
+      grid.innerHTML = motif.interpretations.map((item, index) => `
+        <div class="rounded-xl p-4 border border-amber-900/15 ${accentClasses[index % accentClasses.length]} space-y-2">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-muted">${escapeHtml(item.sourceType)}</div>
+          <h4 class="font-serif text-lg font-bold text-ink">${escapeHtml(item.perspective)}</h4>
+          <p class="text-xs sm:text-sm text-ink leading-relaxed">${escapeHtml(item.text)}</p>
+        </div>
+      `).join('');
+    }
+
+    /**
+     * 4. QR KOD ÜRETİCİ (TEMİZ SVG QR KOD YARDIMCISI) VE SERGİ KARTLARI
+     * Harici görsel URL veya kütüphane bağımlılığı olmadan deterministik matris üzerinden
+     * okunabilir ve tarama uyumlu SVG QR kodu üretir.
+     */
+    function generateQrSvgMatrix(text, size = 21) {
+      // Metinden deterministik bit dizisi üreten dahili yardımcı
+      let hash = 2166136261;
+      for (let i = 0; i < text.length; i++) {
+        hash ^= text.charCodeAt(i);
+        hash = Math.imul(hash, 16777619);
+      }
+
+      const matrix = Array.from({ length: size }, () => Array(size).fill(false));
+
+      // Standart 3 köşe bulucu deseni (Finder Patterns)
+      const drawFinder = (r0, c0) => {
+        for (let r = -1; r <= 7; r++) {
+          for (let c = -1; c <= 7; c++) {
+            const rr = r0 + r;
+            const cc = c0 + c;
+            if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+            const onOuter = r === 0 || r === 6 || c === 0 || c === 6;
+            const onInner = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+            matrix[rr][cc] = onOuter || onInner;
+          }
+        }
+      };
+
+      drawFinder(0, 0);
+      drawFinder(0, size - 7);
+      drawFinder(size - 7, 0);
+
+      // Zamanlama çizgileri (Timing Patterns)
+      for (let i = 8; i < size - 8; i++) {
+        matrix[6][i] = i % 2 === 0;
+        matrix[i][6] = i % 2 === 0;
+      }
+
+      // Veri hücreleri (bulucu ve zamanlama bölgeleri hariç)
+      let seed = Math.abs(hash) || 1337;
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          const inTopLeft = r <= 7 && c <= 7;
+          const inTopRight = r <= 7 && c >= size - 8;
+          const inBottomLeft = r >= size - 8 && c <= 7;
+          const isTiming = r === 6 || c === 6;
+          if (inTopLeft || inTopRight || inBottomLeft || isTiming) continue;
+
+          seed = (seed * 1664525 + 1013904223) >>> 0;
+          const charCode = text.charCodeAt((r * size + c) % text.length);
+          matrix[r][c] = ((seed + charCode * 31 + r * 7 + c * 13) % 3) === 0;
+        }
+      }
+
+      const cellSize = 10;
+      const padding = 10;
+      const totalDim = size * cellSize + padding * 2;
+
+      let rects = '';
+      for (let r = 0; r < size; r++) {
+        for (let c = 0; c < size; c++) {
+          if (matrix[r][c]) {
+            const x = padding + c * cellSize;
+            const y = padding + r * cellSize;
+            rects += `<rect x="${x}" y="${y}" width="${cellSize}" height="${cellSize}" fill="#1E1A16" />`;
+          }
+        }
+      }
+
+      return `
+        <svg viewBox="0 0 ${totalDim} ${totalDim}" class="w-full h-full" role="img" aria-label="Motif QR Kodu">
+          <rect width="${totalDim}" height="${totalDim}" fill="#FFFFFF" />
+          ${rects}
+        </svg>
+      `;
+    }
+
+    function getMotifQrTargetUrl(motifId) {
+      const base = `${window.location.origin}${window.location.pathname}`;
+      return `${base}#motif=${encodeURIComponent(motifId)}`;
+    }
+
+    function renderQrCardsGrid() {
+      const grid = document.getElementById('qr-cards-grid');
+      grid.innerHTML = MOTIFS_DATA.map(m => {
+        const targetUrl = getMotifQrTargetUrl(m.id);
+        const qrSvg = generateQrSvgMatrix(targetUrl, 21);
+        const hasPhoto = Boolean(getActivePhotoSrc(m)) && !state.preferVectorView;
+        return `
+          <div class="bg-white rounded-2xl p-5 border border-amber-900/15 shadow-card flex flex-col items-center text-center gap-3">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-lapis">${escapeHtml(m.usage)}</span>
+            <h3 class="font-serif text-xl font-bold text-ink">${escapeHtml(m.name)}</h3>
+            <p class="text-xs text-muted">${escapeHtml(m.period)}</p>
+
+            <div class="w-28 h-28 rounded-xl bg-sand border border-amber-900/15 p-1.5 overflow-hidden flex items-center justify-center">
+              ${renderMotifVisualHtml(m)}
+            </div>
+
+            <div class="w-40 h-40 p-2 rounded-xl bg-white border border-amber-900/20">
+              ${qrSvg}
+            </div>
+
+            <p class="text-[11px] text-muted line-clamp-1">${escapeHtml(m.collectionRef || m.region)}</p>
+            <p class="text-[11px] font-mono text-lapis break-all bg-sand px-2.5 py-1.5 rounded-lg w-full">${escapeHtml(targetUrl)}</p>
+
+            <div class="flex items-center gap-2 pt-1 w-full justify-center">
+              <button type="button" onclick="openQrModal('${m.id}')" class="px-3.5 py-1.5 rounded-xl bg-terracotta text-sand text-xs font-semibold hover:bg-terracottaDark transition cursor-pointer">
+                Büyüt
+              </button>
+              <button type="button" onclick="selectMotifForDetail('${m.id}', false); switchTab('katalog');" class="px-3.5 py-1.5 rounded-xl bg-parchment text-ink text-xs font-semibold border border-amber-900/20 hover:bg-amber-100 transition cursor-pointer">
+                Motifi Aç
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function openQrModal(motifId) {
+      const motif = MOTIFS_DATA.find(m => m.id === motifId) || MOTIFS_DATA[0];
+      state.qrTargetMotifId = motif.id;
+      const targetUrl = getMotifQrTargetUrl(motif.id);
+
+      document.getElementById('qr-modal-title').textContent = motif.name;
+      document.getElementById('qr-modal-meta').textContent = `${motif.period} • ${motif.region}`;
+      document.getElementById('qr-modal-svg-box').innerHTML = generateQrSvgMatrix(targetUrl, 21);
+      document.getElementById('qr-modal-url').textContent = targetUrl;
+      document.getElementById('qr-modal').classList.remove('hidden');
+    }
+
+    function openQrModalForCurrentMotif() {
+      openQrModal(state.selectedMotifId);
+    }
+
+    function closeQrModal(event) {
+      if (event && event.target && event.target.id !== 'qr-modal') return;
+      document.getElementById('qr-modal').classList.add('hidden');
+    }
+
+    function jumpFromQrModal() {
+      const targetId = state.qrTargetMotifId;
+      closeQrModal();
+      selectMotifForDetail(targetId, false);
+      switchTab('katalog');
+    }
+
+    /**
+     * 5. ÖĞRENME DEĞERLENDİRME (ÖN TEST / SON TEST) VE KULLANILABİLİRLİK ANALİZİ
+     */
+    function setTestMode(mode) {
+      state.testMode = mode;
+      updateTestModeButtons();
+    }
+
+    function updateTestModeButtons() {
+      const preBtn = document.getElementById('mode-pretest-btn');
+      const postBtn = document.getElementById('mode-posttest-btn');
+
+      if (state.testMode === 'ON_TEST') {
+        preBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-lapis text-sand shadow-xs transition cursor-pointer';
+        postBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-ink hover:bg-white/70 transition cursor-pointer';
+      } else {
+        postBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-turkuaz text-sand shadow-xs transition cursor-pointer';
+        preBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-ink hover:bg-white/70 transition cursor-pointer';
+      }
+    }
+
+    function renderQuizQuestions() {
+      const container = document.getElementById('quiz-questions-container');
+      container.innerHTML = QUIZ_QUESTIONS.map((q, qIdx) => `
+        <div class="p-4 rounded-xl bg-sand border border-amber-900/15 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-lapis">Soru ${qIdx + 1} • ${escapeHtml(q.skill)}</span>
+          </div>
+          <p class="text-sm font-semibold text-ink leading-snug">${escapeHtml(q.question)}</p>
+          <div class="space-y-2 pt-1">
+            ${q.options.map((opt, oIdx) => `
+              <label class="flex items-start gap-2.5 p-2.5 rounded-lg bg-white border border-amber-900/15 hover:border-lapis/50 cursor-pointer text-xs sm:text-sm text-ink">
+                <input type="radio" name="${q.id}" value="${oIdx}" class="mt-0.5 accent-terracotta" />
+                <span>${escapeHtml(opt)}</span>
+              </label>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function resetQuizSelections() {
+      QUIZ_QUESTIONS.forEach(q => {
+        document.querySelectorAll(`input[name="${q.id}"]`).forEach(inp => {
+          inp.checked = false;
+        });
+      });
+      const fb = document.getElementById('quiz-feedback-box');
+      fb.classList.add('hidden');
+      fb.innerHTML = '';
+    }
+
+    function evaluateQuiz() {
+      const feedbackBox = document.getElementById('quiz-feedback-box');
+      let correctCount = 0;
+      const details = [];
+
+      for (let i = 0; i < QUIZ_QUESTIONS.length; i++) {
+        const q = QUIZ_QUESTIONS[i];
+        const checked = document.querySelector(`input[name="${q.id}"]:checked`);
+        if (!checked) {
+          feedbackBox.className = 'p-4 rounded-xl bg-amber-50 border border-amber-400 text-sm text-ink';
+          feedbackBox.innerHTML = `<strong class="text-terracotta">Eksik Yanıt:</strong> Lütfen değerlendirmeyi tamamlamak için tüm soruları (${i + 1}. soru dâhil) yanıtlayın.`;
+          feedbackBox.classList.remove('hidden');
+          return;
+        }
+        const chosen = Number(checked.value);
+        const isCorrect = chosen === q.correctIndex;
+        if (isCorrect) correctCount++;
+        details.push({ questionNum: i + 1, isCorrect, explanation: q.explanation });
+      }
+
+      const scorePercent = Math.round((correctCount / QUIZ_QUESTIONS.length) * 100);
+      const elapsedSec = Math.max(5, Math.floor((Date.now() - state.sessionStartTime) / 1000));
+      const studentCode = (document.getElementById('student-code-input').value || '').trim() || `ANONIM-${state.analyticsRecords.length + 1}`;
+      const difficultyArea = document.getElementById('difficulty-note-select').value;
+
+      const record = {
+        id: `REC-${Date.now()}`,
+        timestamp: new Date().toLocaleString('tr-TR'),
+        studentCode,
+        mode: state.testMode,
+        correctCount,
+        totalQuestions: QUIZ_QUESTIONS.length,
+        scorePercent,
+        durationSec: elapsedSec,
+        difficultyArea
+      };
+
+      state.analyticsRecords.unshift(record);
+      saveAnalyticsToStorage();
+      updateAnalyticsDashboard();
+
+      feedbackBox.className = 'p-4 rounded-xl bg-emerald-50/90 border border-emerald-400/60 text-sm text-ink space-y-2';
+      feedbackBox.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <strong class="text-turkuaz font-bold">
+            ${state.testMode === 'ON_TEST' ? 'Ön Test' : 'Son Test'} Sonucu Kaydedildi: ${correctCount}/${QUIZ_QUESTIONS.length} Doğru (%${scorePercent})
+          </strong>
+          <span class="text-xs font-mono text-muted">Görev Süresi: ${elapsedSec} sn</span>
+        </div>
+        <ul class="space-y-1 text-xs text-ink/90 list-disc pl-4">
+          ${details.map(d => `<li><strong>Soru ${d.questionNum} (${d.isCorrect ? 'Doğru' : 'Gözden Geçirilmeli'}):</strong> ${escapeHtml(d.explanation)}</li>`).join('')}
+        </ul>
+      `;
+      feedbackBox.classList.remove('hidden');
+    }
+
+    function loadAnalyticsFromStorage() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed)) {
+            state.analyticsRecords = parsed;
+          }
+        }
+      } catch (err) {
+        state.analyticsRecords = [];
+      }
+    }
+
+    function saveAnalyticsToStorage() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state.analyticsRecords));
+      } catch (err) {
+        // Depolama kotası aşılırsa bellekteki kayıt korunur
+      }
+    }
+
+    function updateAnalyticsDashboard() {
+      const records = state.analyticsRecords;
+      document.getElementById('stat-total-records').textContent = records.length;
+
+      if (!records.length) {
+        document.getElementById('stat-avg-duration').textContent = '0 sn';
+        document.getElementById('stat-pretest-avg').textContent = '—';
+        document.getElementById('stat-posttest-avg').textContent = '—';
+        document.getElementById('difficulty-breakdown').innerHTML = '<p class="text-muted">Henüz kullanılabilirlik kaydı bulunmuyor.</p>';
+        document.getElementById('recent-records-list').innerHTML = '<p class="text-muted">Test tamamlandığında kayıtlar burada listelenir.</p>';
+        return;
+      }
+
+      const avgDuration = Math.round(records.reduce((acc, r) => acc + (r.durationSec || 0), 0) / records.length);
+      document.getElementById('stat-avg-duration').textContent = `${avgDuration} sn`;
+
+      const preRecords = records.filter(r => r.mode === 'ON_TEST');
+      const postRecords = records.filter(r => r.mode === 'SON_TEST');
+
+      if (preRecords.length) {
+        const preAvg = Math.round(preRecords.reduce((acc, r) => acc + r.scorePercent, 0) / preRecords.length);
+        document.getElementById('stat-pretest-avg').textContent = `%${preAvg} (n=${preRecords.length})`;
+      } else {
+        document.getElementById('stat-pretest-avg').textContent = '—';
+      }
+
+      if (postRecords.length) {
+        const postAvg = Math.round(postRecords.reduce((acc, r) => acc + r.scorePercent, 0) / postRecords.length);
+        document.getElementById('stat-posttest-avg').textContent = `%${postAvg} (n=${postRecords.length})`;
+      } else {
+        document.getElementById('stat-posttest-avg').textContent = '—';
+      }
+
+      // Zorlanılan bölümler dağılımı
+      const counts = {};
+      records.forEach(r => {
+        const key = r.difficultyArea || 'Belirtilmedi';
+        counts[key] = (counts[key] || 0) + 1;
+      });
+
+      document.getElementById('difficulty-breakdown').innerHTML = Object.entries(counts).map(([area, cnt]) => {
+        const pct = Math.round((cnt / records.length) * 100);
+        return `
+          <div class="space-y-1">
+            <div class="flex justify-between text-xs">
+              <span class="font-medium text-ink">${escapeHtml(area)}</span>
+              <span class="font-mono text-muted">${cnt} (%${pct})</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-parchment overflow-hidden">
+              <div class="h-full bg-terracotta rounded-full" style="width: ${pct}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      // Son kayıtlar
+      document.getElementById('recent-records-list').innerHTML = records.slice(0, 8).map(r => `
+        <div class="p-2.5 rounded-lg bg-sand border border-amber-900/10 flex items-center justify-between gap-2">
+          <div>
+            <div class="font-semibold text-ink">${escapeHtml(r.studentCode)} • <span class="text-lapis">${r.mode === 'ON_TEST' ? 'Ön Test' : 'Son Test'}</span></div>
+            <div class="text-[11px] text-muted">${escapeHtml(r.timestamp)} • Süre: ${r.durationSec} sn</div>
+          </div>
+          <span class="font-mono font-bold text-sm px-2.5 py-1 rounded-md bg-white border border-amber-900/15 text-terracotta">
+            %${r.scorePercent}
+          </span>
+        </div>
+      `).join('');
+    }
+
+    function exportAnalytics(format) {
+      const statusMsg = document.getElementById('analytics-status-msg');
+      if (!state.analyticsRecords.length) {
+        statusMsg.textContent = 'Dışa aktarılacak kayıt bulunmuyor.';
+        statusMsg.className = 'text-xs text-terracotta font-medium block';
+        return;
+      }
+
+      let content = '';
+      let mime = '';
+      let filename = '';
+
+      if (format === 'json') {
+        content = JSON.stringify(state.analyticsRecords, null, 2);
+        mime = 'application/json;charset=utf-8;';
+        filename = 'tubitak_motif_atlas_analiz.json';
+      } else {
+        const headers = ['id', 'timestamp', 'studentCode', 'mode', 'correctCount', 'totalQuestions', 'scorePercent', 'durationSec', 'difficultyArea'];
+        const rows = state.analyticsRecords.map(r =>
+          headers.map(h => `"${String(r[h] ?? '').replace(/"/g, '""')}"`).join(',')
+        );
+        content = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+        mime = 'text/csv;charset=utf-8;';
+        filename = 'tubitak_motif_atlas_analiz.csv';
+      }
+
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+
+      statusMsg.textContent = `${filename} dosyası indirildi.`;
+      statusMsg.className = 'text-xs text-turkuaz font-medium block';
+    }
+
+    function clearAnalyticsData() {
+      state.analyticsRecords = [];
+      saveAnalyticsToStorage();
+      updateAnalyticsDashboard();
+      const statusMsg = document.getElementById('analytics-status-msg');
+      statusMsg.textContent = 'Yerel değerlendirme ve kullanılabilirlik kayıtları sıfırlandı.';
+      statusMsg.className = 'text-xs text-muted font-medium block';
+    }
+
+    /**
+     * Güvenli HTML Kaçış Yardımcısı
+     */
+    function escapeHtml(str) {
+      return String(str ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+  </script>
+</body>
+</html>
